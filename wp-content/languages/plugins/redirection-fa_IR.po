@@ -1,0 +1,318 @@
+# Translation of Plugins - Redirection - Stable (latest release) in Persian
+# This file is distributed under the same license as the Plugins - Redirection - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-08-19 12:33:25+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: fa\n"
+"Project-Id-Version: Plugins - Redirection - Stable (latest release)\n"
+
+#: includes/core/class-fixer.php:145 models/fixer.php:139
+msgid "Too many regular expressions may impact site performance"
+msgstr "عبارات منظم بیش از حد زیاد، ممکن است بر عملکرد سایت اثر بگذارد."
+
+#: includes/core/class-fixer.php:143 models/fixer.php:137
+msgid "Regular Expressions"
+msgstr "عبارات منظم"
+
+#: includes/compare/class-language.php:39 matches/language.php:35
+#: build/redirection.js:66
+msgid "URL and language"
+msgstr "URL و زبان"
+
+#: includes/database/class-status.php:247
+msgid "Insufficient database permissions detected. Please give your database user appropriate permissions."
+msgstr "دسترسی های دیتابیس کافی نیست. لطفاً به کاربر پایگاه داده خود دسترسی های مناسب دهید."
+
+#. translators: 1: server PHP version. 2: required PHP version.
+#: redirection.php:35
+msgid "Disabled! Detected PHP %1$s, need PHP %2$s+"
+msgstr "غیرفعال شد! PHP %1$s شناسایی شد؛ PHP %2$s+ نیاز است"
+
+#. translators: 1: URL to plugin page, 2: current version, 3: target version
+#: includes/plugin/class-admin.php:154 redirection-admin.php:142
+msgid "Redirection's database needs to be updated - <a href=\"%1$1s\">click to update</a>."
+msgstr "پایگاه‌دادۀ Redirection نیاز به به‌روزرسانی دارد؛ <a href=\"%1$1s\">برای به‌روزرسانی کلیک کنید</a>."
+
+#: includes/plugin/class-admin.php:291 redirection-admin.php:279
+#: build/redirection.js:21
+msgid "Upgrade Database"
+msgstr "ارتقاء پایگاه‌داده"
+
+#: includes/plugin/class-admin.php:746 redirection-admin.php:680
+msgid "Please enable JavaScript"
+msgstr "لطفا جاوااسکریپت را فعال کنید"
+
+#: includes/plugin/class-admin.php:307 redirection-admin.php:295
+msgid "Please upgrade your database"
+msgstr "لطفا بانک اطلاعاتی خود را به‌روزرسانی کنید"
+
+#. translators: displayed when installing the plugin
+#: includes/database/schema/class-latest.php:20
+msgid "Create basic data"
+msgstr "ایجاد دادۀ پایه"
+
+#. translators: displayed when installing the plugin
+#: includes/database/schema/class-latest.php:18
+msgid "Install Redirection tables"
+msgstr "نصب جدول‌های Redirection"
+
+#. translators: 1: URL to plugin page
+#: includes/plugin/class-admin.php:151 redirection-admin.php:139
+msgid "Please complete your <a href=\"%s\">Redirection setup</a> to activate the plugin."
+msgstr "لطفاً برای فعال کردن افزونه، <a href=\"%s\">تنظیمات Redirection</a> را کامل کنید."
+
+#. translators: version number
+#: includes/api/route/class-plugin.php:272
+msgid "Your database does not need updating to %s."
+msgstr "پایگاه‌دادۀ شما نیازی به به‌روزرسانی به %s ندارد."
+
+#. translators: 1: table name
+#: includes/database/schema/class-latest.php:129
+msgid "Table \"%s\" is missing"
+msgstr "جدول «%s» گم شده است"
+
+#. translators: 1: Site URL, 2: Home URL
+#: includes/core/class-fixer.php:180 models/fixer.php:174
+msgid "Site and home URL are inconsistent. Please correct from your Settings > General page: %1$1s is not %2$2s"
+msgstr "URL سایت و صفحۀ اصلی با هم یکسان نیستند. لطفاً از تنظیمات > برگۀ عمومی این را اصلاح کنید: %1$1s معادل %2$2s نیست."
+
+#: actions/nothing.php:17 includes/action/class-nothing.php:19
+#: build/redirection.js:66
+msgid "Do nothing (ignore)"
+msgstr "انجام ندادن (نادیده گرفتن)"
+
+#: includes/compare/class-ip.php:39 matches/ip.php:35 build/redirection.js:66
+msgid "URL and IP"
+msgstr "آدرس و آی‌پی"
+
+#: includes/compare/class-page.php:34 matches/page.php:32
+#: build/redirection.js:66
+msgid "URL and WordPress page type"
+msgstr "URL و نوع برگۀ وردپرس"
+
+#: includes/compare/class-server.php:42 matches/server.php:38
+#: build/redirection.js:66
+msgid "URL and server"
+msgstr "URL و سرور"
+
+#: includes/compare/class-role.php:37 matches/user-role.php:35
+#: build/redirection.js:66
+msgid "URL and role/capability"
+msgstr "URL و نقش/قابلیت"
+
+#: includes/core/class-fixer.php:184 models/fixer.php:178
+msgid "Site and home protocol"
+msgstr "دستورالعمل سایت و خانه"
+
+#: includes/core/class-fixer.php:177 models/fixer.php:171
+msgid "Site and home are consistent"
+msgstr "URL سایت و صفحۀ اصلی با هم یکسان هستند"
+
+#: includes/compare/class-header.php:63 matches/http-header.php:58
+#: build/redirection.js:66
+msgid "URL and HTTP header"
+msgstr "سربرگ URL و HTTP"
+
+#: includes/compare/class-custom.php:41 matches/custom-filter.php:40
+#: build/redirection.js:66
+msgid "URL and custom filter"
+msgstr "URL و صافی سفارشی"
+
+#: includes/compare/class-cookie.php:13 matches/cookie.php:10
+#: build/redirection.js:66
+msgid "URL and cookie"
+msgstr "URL و کوکی"
+
+#: includes/plugin/class-admin.php:690 redirection-admin.php:624
+msgid "Unable to load Redirection ☹️"
+msgstr "قادر نیستیم Redirection را بارگذاری کنیم ☹️"
+
+#: includes/core/functions.php:25 redirection-settings.php:23
+msgid "Trash"
+msgstr "زباله‌دان"
+
+#: includes/plugin/class-admin.php:705 redirection-admin.php:639
+msgid "Please note that Redirection requires the WordPress REST API to be enabled. If you have disabled this then you won't be able to use Redirection"
+msgstr "لطفاً توجه داشته باشید که Redirection نیاز به فعال بودن WordPress REST API دارد. اگر این را غیرفعال کرده باشید، نمی‌توانید از Redirection استفاده کنید"
+
+#. translators: URL
+#: includes/plugin/class-admin.php:562 redirection-admin.php:496
+msgid "You can find full documentation about using Redirection on the <a href=\"%s\" target=\"_blank\">redirection.me</a> support site."
+msgstr "می‌توانید مستندات کامل دربارۀ استفاده از Redirection را در سایت پشتیبانی، یعنی <a href=\"%s\" target=\"_blank\">redirection.me</a>، پیدا کنید."
+
+#. Plugin URI of the plugin
+#: redirection.php
+msgid "https://redirection.me/"
+msgstr "https://redirection.me/"
+
+#. translators: 1: Expected WordPress version, 2: Actual WordPress version
+#: includes/plugin/class-admin.php:675 redirection-admin.php:609
+msgid "Redirection requires WordPress v%1$1s, you are using v%2$2s - please update your WordPress"
+msgstr "Redirection به وردپرس نسخۀ %1$1s نیاز دارد؛ شما از نسخۀ %2$2s استفاده می‌کنید؛ لطفاً وردپرس خود را به‌روزرسانی کنید."
+
+#: includes/plugin/class-admin.php:721 redirection-admin.php:655
+msgid "<code>Redirectioni10n</code> is not defined. This usually means another plugin is blocking Redirection from loading. Please disable all plugins and try again."
+msgstr "<code>Redirectioni10n</code> تعریف نشده است. این معمولاً به این معنی است که افزونه دیگری مانع از بارگذاری Redirection می‌شود. لطفاً همۀ افزونه‌ها را غیرفعال کنید و دوباره امتحان کنید."
+
+#: includes/core/class-fixer.php:134 models/fixer.php:128
+msgid "Post monitor group is valid"
+msgstr "گروه مانیتور ارسال معتبر است"
+
+#: includes/core/class-fixer.php:128 models/fixer.php:122
+msgid "All redirects have a valid group"
+msgstr "همه هدایتگرها یک گروه معتبر دارند"
+
+#: includes/core/class-fixer.php:122 models/fixer.php:116
+msgid "No valid groups, so you will not be able to create any redirects"
+msgstr "هیچ گروه معتبری وجود ندارد، بنابراین شما قادر به ایجاد هر گونه تغییر مسیر نیستید"
+
+#: includes/core/class-fixer.php:115
+#: includes/import-export/importer/class-eps301-redirects.php:96
+#: includes/import-export/importer/class-fake-redirection.php:102
+#: includes/import-export/importer/class-pretty-links.php:65
+#: includes/import-export/importer/class-rank-math.php:101
+#: includes/import-export/importer/class-seo-redirection.php:82
+#: models/fixer.php:109
+msgid "Database tables"
+msgstr "جدول‌های پایگاه داده"
+
+#: includes/core/class-fixer.php:128 models/fixer.php:122
+msgid "Redirects with invalid groups detected"
+msgstr "تغییر مسیرهایی با گروه‌های نامعتبر شناسایی شد"
+
+#: includes/core/class-fixer.php:126 models/fixer.php:120
+msgid "Valid redirect group"
+msgstr "گروه معتبر تغییر مسیر"
+
+#: includes/core/class-fixer.php:122 models/fixer.php:116
+msgid "Valid groups detected"
+msgstr "گروه‌های معتبری شناسایی شد"
+
+#: includes/core/class-fixer.php:120 models/fixer.php:114
+msgid "Valid groups"
+msgstr "گروه‌های معتبر"
+
+#: includes/core/class-fixer.php:164 models/fixer.php:158
+msgid "The following tables are missing:"
+msgstr "جدول‌های زیر گم شده‌اند:"
+
+#: includes/core/class-fixer.php:164 models/fixer.php:158
+msgid "All tables present"
+msgstr "تمام جدول‌ها موجودند"
+
+#: includes/plugin/class-admin.php:692 redirection-admin.php:626
+#: build/redirection.js:21
+msgid "If you are using a page caching plugin or service (CloudFlare, OVH, etc) then you can also try clearing that cache."
+msgstr "اگر از افزونه یا خدمات کش برگه (CloudFlare یا OVH یا غیره) استفاده می‌کنید، می‌توانید پاک کردن آن کش را نیز امتحان کنید."
+
+#: includes/plugin/class-admin.php:678 redirection-admin.php:612
+msgid "Unable to load Redirection"
+msgstr "قادر نیستیم Redirection را بارگذاری کنیم"
+
+#: includes/core/class-fixer.php:134 models/fixer.php:128
+msgid "Post monitor group is invalid"
+msgstr "گروه رصد نوشته نامعتبر است"
+
+#: includes/core/class-fixer.php:132 models/fixer.php:126
+msgid "Post monitor group"
+msgstr "گروه رصد نوشته"
+
+#: includes/plugin/class-admin.php:717 redirection-admin.php:651
+msgid "If you think Redirection is at fault then create an issue."
+msgstr "اگر فکر می‌کنید مشکل از Redirection است، یک موضوع ایجاد کنید."
+
+#: includes/plugin/class-admin.php:691 redirection-admin.php:625
+msgid "This may be caused by another plugin - look at your browser's error console for more details."
+msgstr "علت این مشکل ممکن است افزونۀ دیگری باشد. برای جزئیات بیشتر به کنسول خطای مرورگر خود مراجعه کنید."
+
+#: includes/plugin/class-admin.php:742 redirection-admin.php:676
+msgid "Loading, please wait..."
+msgstr "در حال بارگذاری؛ لطفاً صبر کنید..."
+
+#: includes/plugin/class-admin.php:727 redirection-admin.php:661
+msgid "Create Issue"
+msgstr "ایجاد موضوع"
+
+#. translators: maximum number of log entries
+#: includes/plugin/class-admin.php:390 redirection-admin.php:380
+msgid "Log entries (%d max)"
+msgstr "ورودی ها (%d حداکثر)"
+
+#: actions/error.php:65 includes/action/class-error.php:76
+#: build/redirection.js:66
+msgid "Error (404)"
+msgstr "خطای ۴۰۴"
+
+#: includes/plugin/class-admin.php:294 redirection-admin.php:282
+#: build/redirection.js:66 build/redirection.js:94 build/redirection.js:97
+msgid "Settings"
+msgstr "تنظیمات"
+
+#: includes/plugin/class-admin.php:563 redirection-admin.php:497
+msgid "Redirection Support"
+msgstr "پشتیبانی تغییر مسیر"
+
+#. Description of the plugin
+#: redirection.php
+msgid "Manage all your 301 redirects and monitor 404 errors"
+msgstr "مدیریت تمام ۳۰۱ تغییر مسیر و نظارت بر خطاهای ۴۰۴"
+
+#. Author of the plugin
+#: redirection.php
+msgid "John Godley"
+msgstr "جان گادلی"
+
+#: includes/compare/class-login.php:39 matches/login.php:37
+#: build/redirection.js:66
+msgid "URL and login status"
+msgstr "نشانی و وضعیت ورودی"
+
+#: includes/compare/class-referrer.php:50 matches/referrer.php:45
+#: build/redirection.js:66
+msgid "URL and referrer"
+msgstr "نشانی و ارجاع دهنده"
+
+#: includes/compare/class-url.php:26 matches/url.php:24 build/redirection.js:66
+msgid "URL only"
+msgstr "فقط نشانی"
+
+#: includes/compare/class-agent.php:50 matches/user-agent.php:45
+#: build/redirection.js:66
+msgid "URL and user agent"
+msgstr "نشانی و عامل کاربری"
+
+#: includes/api/route/class-plugin.php:200 includes/core/class-fixer.php:244
+#: includes/core/class-fixer.php:299
+#: includes/database/schema/class-latest.php:172
+#: includes/group/class-group.php:306 models/fixer.php:238 models/fixer.php:293
+#: models/group.php:304 build/redirection.js:103
+msgid "Redirections"
+msgstr "تغییر مسیرها"
+
+#: includes/database/schema/class-latest.php:177
+msgid "Modified Posts"
+msgstr "نوشته‌های اصلاح‌یافته"
+
+#: actions/url.php:52 includes/action/class-url.php:54 build/redirection.js:66
+msgid "Redirect to URL"
+msgstr "تغییر مسیر نشانی‌ها"
+
+#: actions/random.php:48 includes/action/class-random.php:48
+#: build/redirection.js:66
+msgid "Redirect to random post"
+msgstr "تغییر مسیر به نوشته‌های تصادفی"
+
+#: actions/pass.php:75 includes/action/class-pass.php:76
+#: build/redirection.js:66
+msgid "Pass-through"
+msgstr "Pass-through"
+
+#. Plugin Name of the plugin
+#: redirection.php build/redirection.js:18 build/redirection.js:66
+msgid "Redirection"
+msgstr "Redirection"
