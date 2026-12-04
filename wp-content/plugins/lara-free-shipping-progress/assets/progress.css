@@ -1,0 +1,27 @@
+#lara-free-shipping-bar.lara-fsp{--lara-fsp-ink:#692d48;--lara-fsp-strong:#a72963;position:relative;z-index:30;box-sizing:border-box;width:100%;margin:0;background:linear-gradient(90deg,var(--lara-fsp-background),#fce6ef 50%,var(--lara-fsp-background));color:var(--lara-fsp-ink);font-family:inherit!important;font-style:normal;line-height:1.4;box-shadow:inset 0 -1px rgba(215,92,145,.14);contain:layout paint}
+#lara-free-shipping-bar *{box-sizing:border-box}
+#lara-free-shipping-bar .lara-fsp__inner{max-width:1320px;min-height:60px;margin:0 auto;padding:10px 32px;display:grid;grid-template-columns:1fr minmax(220px,440px) 1fr;grid-template-areas:"head bar rem";align-items:center;gap:32px;direction:rtl}
+#lara-free-shipping-bar .lara-fsp__headline{grid-area:head;display:flex;align-items:center;gap:10px;min-width:0;color:#8f2c56;font-size:16px;font-weight:800;white-space:nowrap}
+#lara-free-shipping-bar .lara-fsp__gift{display:grid;place-items:center;width:30px;height:30px;flex:none;color:var(--lara-fsp-accent)}
+#lara-free-shipping-bar .lara-fsp__gift svg{display:block;width:28px;height:28px}
+#lara-free-shipping-bar .woocommerce-Price-amount{font:inherit;color:inherit;white-space:nowrap}
+#lara-free-shipping-bar .lara-fsp__progress{grid-area:bar;--t:38px;position:relative;width:100%;height:8px;border-radius:20px;background:rgba(255,255,255,.9);box-shadow:inset 0 0 0 1px rgba(195,113,149,.27)}
+#lara-free-shipping-bar .lara-fsp__fill{position:absolute;inset:0;border-radius:inherit;background:linear-gradient(270deg,var(--lara-fsp-accent),#e477a6);transform:scaleX(calc(var(--p,0)/100));transform-origin:100% 50%;transition:transform .35s ease}
+#lara-free-shipping-bar .lara-fsp__truck{position:absolute;top:50%;right:calc((100% - var(--t))*var(--p,0)/100);display:block;width:var(--t);height:calc(var(--t)*.76);color:#3d343b;transform:translateY(-54%) scaleX(-1);transition:right .35s ease;filter:drop-shadow(0 2px 1px #fff)}
+#lara-free-shipping-bar .lara-fsp__truck svg{display:block;width:100%;height:100%}
+#lara-free-shipping-bar .lara-fsp__remaining{grid-area:rem;min-width:0;text-align:left;color:#7d405b;font-size:14px;font-weight:600;white-space:nowrap}
+#lara-free-shipping-bar .lara-fsp__remaining-amount{color:var(--lara-fsp-strong);font-size:17px;font-weight:800}
+#lara-free-shipping-bar.lara-fsp--complete .lara-fsp__remaining{color:var(--lara-fsp-strong);font-weight:800}
+@media(max-width:1100px){#lara-free-shipping-bar .lara-fsp__inner{gap:20px;padding-inline:20px;grid-template-columns:auto minmax(160px,1fr) auto}#lara-free-shipping-bar .lara-fsp__headline{font-size:14px}#lara-free-shipping-bar .lara-fsp__remaining{font-size:13px}#lara-free-shipping-bar .lara-fsp__remaining-amount{font-size:15px}}
+@media(max-width:900px){#lara-free-shipping-bar .lara-fsp__inner{min-height:56px;padding:8px 20px 11px;grid-template-columns:1fr auto;grid-template-areas:"head rem" "bar bar";gap:7px 16px}#lara-free-shipping-bar .lara-fsp__progress{--t:30px;height:7px;margin-top:3px}}
+@media(max-width:680px){
+#lara-free-shipping-bar .lara-fsp__inner{min-height:52px;padding:7px 14px 10px;grid-template-columns:auto 1fr;grid-template-areas:"head rem" "bar bar";gap:6px 8px}
+#lara-free-shipping-bar .lara-fsp__headline{gap:6px;font-size:13px;font-weight:700}
+#lara-free-shipping-bar .lara-fsp__gift,#lara-free-shipping-bar .lara-fsp__gift svg{width:20px;height:20px}
+#lara-free-shipping-bar .lara-fsp__progress{--t:26px;height:6px;margin-top:3px}
+#lara-free-shipping-bar .lara-fsp__remaining{text-align:right;font-size:12px;overflow:hidden;text-overflow:ellipsis}
+#lara-free-shipping-bar .lara-fsp__remaining-amount{font-size:14px}
+#lara-free-shipping-bar.lara-fsp--progress .lara-fsp__headline-text,#lara-free-shipping-bar.lara-fsp--empty .lara-fsp__remaining,#lara-free-shipping-bar.lara-fsp--complete .lara-fsp__remaining{display:none}
+}
+@media(max-width:360px){#lara-free-shipping-bar .lara-fsp__inner{padding-inline:10px}#lara-free-shipping-bar .lara-fsp__headline{font-size:12px}#lara-free-shipping-bar .lara-fsp__remaining{font-size:11px}#lara-free-shipping-bar .lara-fsp__remaining-amount{font-size:13px}}
+@media(prefers-reduced-motion:reduce){#lara-free-shipping-bar .lara-fsp__fill,#lara-free-shipping-bar .lara-fsp__truck{transition:none}}
