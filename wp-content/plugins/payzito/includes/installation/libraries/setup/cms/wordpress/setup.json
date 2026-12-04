@@ -1,0 +1,41 @@
+{
+  "index": "payzito",
+  "name": "payzito",
+  "translate": "پی‌زیتو",
+  "full_translate": "پی‌زیتو",
+  "version": "1.4.8",
+  "type": "biz",
+  "actions": [
+    {
+      "data": [
+        {
+          "PAAction": "callMethod",
+          "PAFile": "{pco}/cms/wordpress/installer/installer.php",
+          "PAClass" : "Payzito.Cms.Wordpress.Installer.Installer",
+          "PAMethod" : "activation"
+        }
+      ],
+      "label": "اقدامات اولیه پلاگین"
+    },
+    {
+      "data": [
+        {
+          "PAAction": "finalTasks",
+          "PAElement": "pkg_payzito"
+        }
+      ],
+      "label": "اقدامات نهایی"
+    }
+  ],
+  "changelogs": [
+    {
+      "version": "1.4.8",
+      "changelogs": [
+        {
+          "type": "improved",
+          "text": "ارتقاء تجربه کاربری در پنل مدیریت پِی زیتو"
+        }
+      ]
+    }
+  ]
+}
