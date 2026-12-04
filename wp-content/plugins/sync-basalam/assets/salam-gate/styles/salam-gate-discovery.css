@@ -1,0 +1,15 @@
+.salam-gate-page .sg-public-tools { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
+.salam-gate-page .sg-public-tool { display: flex; gap: 12px; padding: 20px; color: #27364b; text-decoration: none; background: #fff; border: 1px solid #e6e9ed; border-radius: 12px; transition: border-color .15s, box-shadow .15s; }
+.salam-gate-page .sg-public-tool:hover { border-color: #eaa576; box-shadow: 0 4px 15px #b94c1010; }
+.salam-gate-page .sg-public-tool > .dashicons { color: #d94d12; margin-top: 3px; flex-shrink: 0; }
+.salam-gate-page .sg-public-tool strong { display: block; margin-bottom: 6px; }
+.salam-gate-page .sg-public-tool p { font-size: 13px; color: #586576; margin: 0; line-height: 1.9; }
+.salam-gate-page .sg-public-tools-note { margin: 0; color: #657083; font-size: 13px; }
+.salam-gate-page .sg-calc-activation { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 18px; margin-top: 18px; background: #fff6ee; border: 1px solid #f1d9c5; border-radius: 12px; }
+.salam-gate-page .sg-calc-activation[hidden] { display: none; }
+.salam-gate-page .sg-calc-activation p { margin: 4px 0 0; font-size: 13px; }
+.salam-gate-page .sg-po-catalog-date { color: #657083; font-size: 12px; margin: 8px 0 0; }
+@media (max-width: 782px) {
+  .salam-gate-page .sg-public-tools { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { .salam-gate-page .sg-public-tool { transition: none; } }
