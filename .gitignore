@@ -5,13 +5,8 @@
 #
 # Note: if you want to stage/commit WP core files
 # you can delete this whole section/until Configuration.
-/wp-admin/
-/wp-content/index.php
-/wp-content/languages
-/wp-content/plugins/index.php
-/wp-content/themes/index.php
+
 /wp-includes/
-/index.php
 /license.txt
 /readme.html
 /wp-*.php
@@ -46,3 +41,31 @@ wp-config.php
 # Note: If you wish to whitelist themes,
 # uncomment the next line
 #/wp-content/themes
+
+# WordPress site runtime and installed third-party assets
+/wp-admin/
+/index.php
+/wp-content/index.php
+/wp-content/languages/
+/wp-content/plugins/index.php
+/wp-content/themes/index.php
+/wp-content/uploads/
+/wp-content/upgrade/
+/wp-content/upgrade-temp-backup/
+/wp-content/duplicator-backups/
+/wp-content/wc-logs/
+/wp-content/woocommerce_uploads/
+/wp-content/elementor/
+/wp-content/litespeed/
+/wp-content/mailster/
+/wp-content/mailoptin-optin-log/
+/wp-content/wpcode/
+/wp-content/wpseo-redirects/
+/wp-content/xlplugins/
+/wp-content/plugins/*
+!/wp-content/plugins/lara-free-shipping-progress/
+!/wp-content/plugins/lara-rahkaran-discount-cards/
+!/wp-content/plugins/tara-delivery-time/
+!/wp-content/plugins/thirdparty-order-status/
+!/wp-content/plugins/woo-smart-recommendation/
+/wp-content/themes/*
