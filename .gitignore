@@ -9,11 +9,13 @@
 /wp-includes/
 /license.txt
 /readme.html
-/wp-*.php
 /xmlrpc.php
 
 # Configuration
 wp-config.php
+.env
+.env.*
+!.env.example
 
 # Example themes
 /wp-content/themes/twenty*/
