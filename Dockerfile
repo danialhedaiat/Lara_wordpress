@@ -1,4 +1,4 @@
-FROM wordpress:7.1.5-php8.3-apache
+FROM docker.abrha.net/library/wordpress:7.1.5-php8.3-apache
 
 ARG TARGETARCH
 
