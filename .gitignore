@@ -56,3 +56,6 @@ wp-config.php
 # WordPress runtime configuration and Redux markers
 /wp-content/redux/
 **/.htaccess
+
+# macOS Finder metadata
+.DS_Store
