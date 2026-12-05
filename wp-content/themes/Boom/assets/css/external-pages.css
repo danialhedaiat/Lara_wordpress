@@ -1,0 +1,39 @@
+/**
+ * استایل برای صفحات خارجی (External Pages)
+ * فقط محتوا نمایش داده می‌شود - بدون header, footer, sidebar
+ */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.site {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.site-content,
+.content-area,
+.site-main,
+article,
+.entry-content {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* مخفی کردن همه چیز به جز محتوا */
+.site-header,
+.site-footer,
+.entry-header,
+.entry-footer,
+#secondary,
+.widget-area {
+    display: none !important;
+}

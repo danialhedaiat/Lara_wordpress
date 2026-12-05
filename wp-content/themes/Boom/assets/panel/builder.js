@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./chunks/BuilderApp-DLFxvwxE.js","./chunks/vendor-CNz4l10e.js","./chunks/preload-helper-B0_tA2tc.js"])))=>i.map(i=>d[i]);
+import{_ as o}from"./chunks/preload-helper-B0_tA2tc.js";import{bR as r,j as i}from"./chunks/vendor-CNz4l10e.js";const e=document.getElementById("boom-builder-root");e&&o(async()=>{const{BuilderApp:t}=await import("./chunks/BuilderApp-DLFxvwxE.js");return{BuilderApp:t}},__vite__mapDeps([0,1,2]),import.meta.url).then(({BuilderApp:t})=>r.createRoot(e).render(i.jsx(t,{})));

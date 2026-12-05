@@ -1,0 +1,635 @@
+@font-face {
+    font-family: 'YekanBakh';
+    src: url('../../fonts/YekanBakh-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    font-family: 'YekanBakh', sans-serif;
+}
+
+/* استایل‌های سفارشی برای صفحه پرداخت سفارش (order-pay) - مدرن و شیک */
+
+/* تنظیمات پایه */
+body.woocommerce-order-pay {
+    background: linear-gradient(135deg, #f5f7fa 0%, #e8ebf0 100%) !important;
+    font-family: YekanBakh, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+    min-height: 100vh;
+}
+
+.btn {
+    font-family: YekanBakh, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+}
+
+/* کانتینر اصلی - عرض بیشتر */
+.woocommerce-order-pay #primary,
+.woocommerce-order-pay .site-content {
+    background: transparent !important;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* جزئیات سفارش (order_details) - کارت زیبا */
+.woocommerce-order-pay ul.order_details {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    border: none;
+    border-radius: 20px;
+    padding: 30px;
+    margin: 0 0 25px 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    position: relative;
+    overflow: hidden;
+}
+
+.woocommerce-order-pay ul.order_details::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #fff 0%, #ddd 100%);
+}
+
+.woocommerce-order-pay ul.order_details li {
+    margin: 0;
+    padding: 0;
+    font-size: 13px;
+    color: #aaa;
+    text-align: center;
+}
+
+.woocommerce-order-pay ul.order_details li strong {
+    display: block;
+    margin-top: 8px;
+    font-size: 18px;
+    color: #fff;
+    font-weight: 700;
+}
+
+/* کانتینر اصلی کارت به کارت */
+.woocommerce.cardtocard {
+    background: #fff;
+    border: none;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+}
+
+.woocommerce.cardtocard>p {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border: 1px solid #dee2e6;
+    border-radius: 12px;
+    padding: 18px 22px;
+    font-size: 14px;
+    line-height: 1.9;
+    color: #495057;
+    margin-bottom: 30px;
+    border-right: 4px solid #000;
+}
+
+/* عنوان اطلاعات واریز */
+.woocommerce.cardtocard h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #000;
+    margin: 0 0 25px 0;
+    padding-bottom: 15px;
+    border-bottom: 3px solid #000;
+    position: relative;
+}
+
+.woocommerce.cardtocard h2::after {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    right: 0;
+    width: 80px;
+    height: 3px;
+    background: #666;
+}
+
+/* جدول اطلاعات واریز - عرض بیشتر */
+.cardtocard-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 35px;
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.cardtocard-table thead {
+    background: linear-gradient(135deg, #000 0%, #2d2d2d 100%);
+    color: #fff;
+}
+
+.cardtocard-table thead th {
+    padding: 18px 25px;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center !important;
+}
+
+.cardtocard-table tbody td {
+    padding: 20px 25px;
+    text-align: center !important;
+    font-size: 16px;
+    color: #2d2d2d;
+    font-weight: 500;
+    border-top: 1px solid #f0f0f0;
+}
+
+/* جدول ریسپانسیو برای موبایل */
+@media (max-width: 768px) {
+    .cardtocard-table {
+        display: block;
+        overflow-x: visible;
+    }
+
+    .cardtocard-table thead {
+        display: none;
+    }
+
+    .cardtocard-table tbody {
+        display: block;
+    }
+
+    .cardtocard-table tbody tr {
+        display: block;
+        margin-bottom: 20px;
+        background: #fafafa;
+        border: 2px solid #e0e0e0;
+        border-radius: 12px;
+        padding: 15px;
+    }
+
+    .cardtocard-table tbody td {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 0;
+        border: none;
+        border-bottom: 1px solid #e5e5e5;
+        text-align: right !important;
+    }
+
+    .cardtocard-table tbody td:last-child {
+        border-bottom: none;
+    }
+
+    .cardtocard-table tbody td:before {
+        content: attr(data-label);
+        font-weight: 700;
+        color: #000;
+        margin-left: 10px;
+    }
+}
+
+/* فرم */
+.cardtocard-checkout-form {
+    max-width: 100% !important;
+    margin-top: 35px;
+}
+
+.cardtocard-checkout-form .form-row {
+    margin-bottom: 22px;
+    clear: both;
+}
+
+/* لیبل‌ها */
+.cardtocard_label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #2d2d2d;
+    margin: 0 0 10px 0 !important;
+    display: block !important;
+    float: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    letter-spacing: 0.3px;
+}
+
+.cardtocard_label .required {
+    color: #e74c3c;
+    margin-right: 3px;
+}
+
+/* کادر دور سلکت باکس‌ها - روش پرداخت */
+#cardtocard_to_shetab_select,
+#cardtocard_to_hesab_select,
+#cardtocard_to_paya_select {
+    background: #fafafa;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+/* فیلدهای ورودی - عرض کامل */
+.cardtocard_field.input-text,
+.cardtocard_field textarea {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 12px 16px !important;
+    border: 2px solid #e0e0e0 !important;
+    border-radius: 12px !important;
+    font-size: 14px !important;
+    color: #2d2d2d !important;
+    background: #fafafa !important;
+    margin: 0 !important;
+    float: none !important;
+    text-align: right !important;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    box-sizing: border-box;
+}
+
+.cardtocard_field.input-text:focus,
+.cardtocard_field textarea:focus {
+    outline: none;
+    border-color: #000 !important;
+    background: #fff !important;
+    box-shadow: 0 0 0 4px rgba(0, 0, 0, 0.06);
+    transform: translateY(-1px);
+}
+
+/* فیلدهای شماره کارت 16 رقمی - کنار هم در یک خط */
+form#cardtocard-checkout-form p#cardtocard_from_shetab {
+    display: flex !important;
+    gap: 15px !important;
+    flex-wrap: nowrap !important;
+    justify-content: flex-start;
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+form#cardtocard-checkout-form input.input-text.cardtocard_from_shetab.cardtocard_from_shetab_focus.cardtocard_field[style] {
+    flex: 1 !important;
+    min-width: 96px !important;
+    max-width: none !important;
+    width: 25% !important;
+    text-align: center !important;
+    font-size: 20px !important;
+    font-weight: 700 !important;
+    letter-spacing: 2.5px !important;
+    padding: 16px 12px !important;
+    border-radius: 12px !important;
+    border: 2px solid #e0e0e0 !important;
+    background: #fafafa !important;
+    margin: 0 !important;
+    float: none !important;
+    height: 52px !important;
+    box-sizing: border-box !important;
+}
+
+form#cardtocard-checkout-form input.input-text.cardtocard_from_shetab.cardtocard_from_shetab_focus.cardtocard_field:focus {
+    border-color: #000 !important;
+    background: #fff !important;
+    box-shadow: 0 0 0 4px rgba(0, 0, 0, 0.06) !important;
+}
+
+/* سلکت باکس‌ها */
+.cardtocard_field select {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 14px 18px !important;
+    border: 2px solid #e0e0e0 !important;
+    border-radius: 12px !important;
+    font-size: 15px !important;
+    color: #2d2d2d !important;
+    background: #fafafa !important;
+    height: 52px !important;
+    font-weight: 500;
+    margin: 0 !important;
+    float: none !important;
+    box-sizing: border-box;
+}
+
+.select2-container {
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+.select2-container--default .select2-selection--single {
+    height: 52px !important;
+    display: flex;
+    align-items: center;
+    border: 2px solid #e0e0e0 !important;
+    border-radius: 12px !important;
+    background: #fafafa !important;
+    transition: all 0.3s ease;
+}
+
+.select2-container--default.select2-container--focus .select2-selection--single {
+    border-color: #000 !important;
+    background: #fff !important;
+    box-shadow: 0 0 0 4px rgba(0, 0, 0, 0.06);
+}
+
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+    line-height: 52px !important;
+    padding-right: 18px !important;
+    color: #2d2d2d !important;
+    font-weight: 500;
+    font-size: 15px !important;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__arrow {
+    height: 50px !important;
+}
+
+/* گروه فیلدهای تاریخ - کنار هم */
+div#cardtocard_date {
+    margin-bottom: 22px;
+}
+
+div#cardtocard_date>label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+div#cardtocard_date>*:not(label) {
+    display: flex !important;
+    gap: 12px !important;
+    flex-wrap: nowrap !important;
+    width: 100%;
+}
+
+form#cardtocard-checkout-form div#cardtocard_date input.input-text.cardtocard_year.cardtocard_field[style] {
+    flex: 1 !important;
+    min-width: 96px !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 14px 16px !important;
+    text-align: center !important;
+    width: auto !important;
+    float: none !important;
+    height: 52px !important;
+    box-sizing: border-box !important;
+    font-size: 15px !important;
+}
+
+div#cardtocard_date .cardtocard_month_wrap,
+div#cardtocard_date .cardtocard_day_wrap {
+    flex: 1 !important;
+    min-width: 96px !important;
+    max-width: none !important;
+    margin: 0 !important;
+    width: auto !important;
+    display: inline-block !important;
+    float: none !important;
+}
+
+div#cardtocard_date .cardtocard_month_wrap .select2-container,
+div#cardtocard_date .cardtocard_day_wrap .select2-container {
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+/* گروه فیلدهای ساعت - کنار هم */
+div#cardtocard_time {
+    margin-bottom: 22px;
+}
+
+div#cardtocard_time>label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+div#cardtocard_time>*:not(label) {
+    display: flex !important;
+    gap: 12px !important;
+    flex-wrap: nowrap !important;
+    width: 100%;
+}
+
+form#cardtocard-checkout-form div#cardtocard_time input.input-text.cardtocard_hour.cardtocard_time.cardtocard_field[style],
+form#cardtocard-checkout-form div#cardtocard_time input.input-text.cardtocard_min.cardtocard_time.cardtocard_field[style] {
+    flex: 1 !important;
+    min-width: 96px !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 14px 16px !important;
+    text-align: center !important;
+    width: auto !important;
+    float: none !important;
+    height: 52px !important;
+    box-sizing: border-box !important;
+    font-size: 15px !important;
+}
+
+div#cardtocard_time .cardtocard_am_pm_wrap {
+    flex: 1 !important;
+    min-width: 96px !important;
+    max-width: none !important;
+    margin: 0 !important;
+    width: auto !important;
+    display: inline-block !important;
+    float: none !important;
+}
+
+div#cardtocard_time .cardtocard_am_pm_wrap .select2-container {
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+/* اصلاح placeholder و سایز select2 */
+.select2-container--default .select2-selection--single .select2-selection__placeholder {
+    color: #999 !important;
+}
+
+div#cardtocard_date .select2-container--default .select2-selection--single .select2-selection__rendered,
+div#cardtocard_time .select2-container--default .select2-selection--single .select2-selection__rendered {
+    color: #2d2d2d !important;
+}
+
+div#cardtocard_date select option:first-child,
+div#cardtocard_time select option:first-child {
+    color: #999;
+}
+
+/* دکمه‌ها - طراحی بهتر */
+.cardtocard-checkout-form>p:last-child {
+    display: flex;
+    gap: 15px;
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 2px solid #f0f0f0;
+}
+
+.cardtocard-checkout-form .button,
+.cardtocard-checkout-form .btn {
+    flex: 1;
+    padding: 16px 35px;
+    font-size: 15px;
+    font-weight: 700;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    margin: 0 !important;
+    letter-spacing: 0.5px;
+    text-align: center;
+}
+
+#cardtocard_payment_button {
+    background: linear-gradient(135deg, #000 0%, #2d2d2d 100%);
+    color: #fff;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    flex: 2;
+}
+
+#cardtocard_payment_button:hover {
+    background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+}
+
+#cardtocard_payment_button:active {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+}
+
+.cancel.btn {
+    background: #fff;
+    color: #2d2d2d;
+    border: 2px solid #e0e0e0;
+    flex: 1;
+}
+
+.cancel.btn:hover {
+    background: #f8f9fa;
+    border-color: #2d2d2d;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Textarea */
+#cardtocard_note_text {
+    min-height: 100px !important;
+    max-height: 200px;
+    resize: vertical;
+}
+
+/* بهبود ظاهر blockUI */
+.cardtocard-checkout-form .blockUI.blockMsg {
+    border: none !important;
+    background: rgba(0, 0, 0, 0.85) !important;
+    color: #fff !important;
+    border-radius: 12px !important;
+    padding: 20px 30px !important;
+    font-weight: 600;
+}
+
+/* حذف استایل‌های inline */
+.cardtocard_field[style] {
+    margin: 0 !important;
+    float: none !important;
+}
+
+/* ریسپانسیو */
+@media (max-width: 768px) {
+
+    .woocommerce-order-pay #primary,
+    .woocommerce-order-pay .site-content {
+        padding: 20px 15px;
+    }
+
+    .woocommerce.cardtocard {
+        padding: 25px 20px;
+        border-radius: 16px;
+    }
+
+    .woocommerce-order-pay ul.order_details {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        padding: 25px 20px;
+        border-radius: 16px;
+    }
+
+    form#cardtocard-checkout-form p#cardtocard_from_shetab {
+        flex-wrap: wrap !important;
+        gap: 8px !important;
+    }
+
+    form#cardtocard-checkout-form input.input-text.cardtocard_from_shetab.cardtocard_from_shetab_focus.cardtocard_field[style] {
+        flex: 1 1 calc(25% - 6px) !important;
+        min-width: calc(25% - 6px) !important;
+        max-width: calc(25% - 6px) !important;
+        font-size: 14px !important;
+        padding: 10px 6px !important;
+        letter-spacing: 1px !important;
+    }
+
+    div#cardtocard_date>*:not(label),
+    div#cardtocard_time>*:not(label) {
+        flex-wrap: wrap !important;
+        gap: 8px !important;
+    }
+
+    form#cardtocard-checkout-form div#cardtocard_date input.input-text.cardtocard_year.cardtocard_field[style],
+    div#cardtocard_date .cardtocard_month_wrap,
+    div#cardtocard_date .cardtocard_day_wrap,
+    form#cardtocard-checkout-form div#cardtocard_time input.input-text.cardtocard_hour.cardtocard_time.cardtocard_field[style],
+    form#cardtocard-checkout-form div#cardtocard_time input.input-text.cardtocard_min.cardtocard_time.cardtocard_field[style],
+    div#cardtocard_time .cardtocard_am_pm_wrap {
+        flex: 1 1 calc(33.333% - 6px) !important;
+        min-width: calc(33.333% - 6px) !important;
+    }
+
+    .cardtocard-checkout-form>p:last-child {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .cardtocard-checkout-form .button,
+    .cardtocard-checkout-form .btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .woocommerce-order-pay ul.order_details {
+        grid-template-columns: 1fr;
+    }
+
+    .woocommerce.cardtocard {
+        padding: 20px 16px;
+    }
+
+    form#cardtocard-checkout-form input.input-text.cardtocard_from_shetab.cardtocard_from_shetab_focus.cardtocard_field[style] {
+        font-size: 13px !important;
+        letter-spacing: 0.5px !important;
+        padding: 10px 4px !important;
+    }
+}
+
+/* انیمیشن ورود */
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.woocommerce-order-pay ul.order_details,
+.woocommerce.cardtocard {
+    animation: slideInUp 0.5s ease-out;
+}

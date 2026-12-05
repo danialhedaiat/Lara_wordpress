@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="./vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- تایتل از سمت یواست یا React Helmet مدیریت می‌شه -->
+  <meta key="title" content="Vite + HeroUI" property="og:title" />
+  <meta content="Make beautiful websites regardless of your design experience." property="og:description" />
+  <meta content="Make beautiful websites regardless of your design experience." name="description" />
+  <link href="./favicon-DI5FVxIz.ico" rel="icon" />
+  <script type="module" crossorigin src="./index.js"></script>
+  <link rel="modulepreload" crossorigin href="./vendor-react-BYG_1quy.js">
+  <link rel="modulepreload" crossorigin href="./vendor-animation-B50lSjn6.js">
+  <link rel="modulepreload" crossorigin href="./vendor-ui-BHjZr_qj.js">
+  <link rel="stylesheet" crossorigin href="./vendor-animation-BwXjGcf2.css">
+  <link rel="stylesheet" crossorigin href="./index.css">
+</head>
+
+<body>
+  <script>
+    // اعمال فوری تم قبل از رندر React (جلوگیری از فلش)
+    (function(){
+      var t = localStorage.getItem('heroui-theme');
+      if (!t) {
+        // کاربر هنوز انتخابی نکرده - پیش‌فرض بک‌اند را از meta بخوان
+        try {
+          var meta = document.querySelector('meta[name="custom-theme-settings"]');
+          if (meta && meta.content) {
+            var raw = JSON.parse(meta.content);
+            var dt = typeof raw.dark_theme === 'string' ? JSON.parse(raw.dark_theme) : raw.dark_theme;
+            var mode = dt && dt.mode || 'both';
+            var def = dt && dt['default'] || 'system';
+            if (mode === 'dark') { t = 'dark'; }
+            else if (mode === 'light') { t = 'light'; }
+            else if (mode === 'both') {
+              if (def === 'dark') { t = 'dark'; }
+              else if (def === 'light') { t = 'light'; }
+              else if (def === 'system') {
+                t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+              }
+            }
+            if (t) localStorage.setItem('heroui-theme', t);
+          }
+        } catch(e){}
+      }
+      if (t === 'dark') document.documentElement.classList.add('dark');
+      else if (t === 'light') document.documentElement.classList.remove('dark');
+    })()
+  </script>
+  <div id="root"></div>
+</body>
+
+</html>
