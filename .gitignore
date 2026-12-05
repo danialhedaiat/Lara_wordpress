@@ -53,3 +53,6 @@ wp-config.php
 # Note: If you wish to whitelist themes,
 # uncomment the next line
 #/wp-content/themes
+# WordPress runtime configuration and Redux markers
+/wp-content/redux/
+**/.htaccess
