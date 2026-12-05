@@ -1,20 +1,24 @@
 # Lara_wordpress
 # Run with Docker
 
-This repository includes a Docker setup for the WordPress site. It runs the
-tracked WordPress code with MySQL and keeps database data and uploads in
-named Docker volumes.
+This repository contains the WordPress image source. The main Docker Compose
+project is `D:\workspace\Lara\docker-compose.yml`; it builds WordPress from
+this folder and connects it to Lara's MySQL service. Uploaded media is kept in
+a named Docker volume.
+
+The Boom theme contains ionCube-encoded PHP. The image build downloads the
+Linux ionCube Loader for PHP 8.3 from the official distribution site, so the
+Docker build needs access to `downloads.ioncube.com`.
 
 1. Install Docker Desktop (or Docker Engine with the Compose plugin).
-2. Copy `.env.example` to `.env` and replace both database passwords with
-   strong, different values. `WORDPRESS_PORT` selects the website port, and
-   `MYSQL_PORT` selects the host port for MySQL.
-3. Start the site with `docker compose up -d --build`.
-4. Open `http://localhost:8080` (or the port set by `WORDPRESS_PORT`). MySQL
-   is available on `localhost:3306` (or the port set by `MYSQL_PORT`).
+2. From `D:\workspace\Lara`, start WordPress and its MySQL dependency with
+   `docker compose --env-file .\Lara_webhook\.env up -d --build wordpress`.
+   Use `up -d --build` without `wordpress` to start the full Lara stack.
+3. Open `http://localhost:8080` (or the port set by
+   `WORDPRESS_PUBLISHED_PORT`).
 
-The first launch initializes a fresh database. To bring an existing site,
-import a database dump into the `db` service and configure `WP_HOME` and
+WordPress and the Lara webhook use the same MySQL database. WordPress tables
+use the `WORDPRESS_TABLE_PREFIX` value (default `wp_`). Set `WP_HOME` and
 `WP_SITEURL` in `.env` for the destination URL. Uploaded media is stored in
 the `wordpress_uploads` volume and is not included in the repository.
 
@@ -23,6 +27,6 @@ the image, and the official WordPress image generates its config from the
 `WORDPRESS_DB_*` environment values in Compose. Site URLs are added through
 `WORDPRESS_CONFIG_EXTRA`.
 
-Use `docker compose down` to stop the containers. The named database and upload
-volumes remain in place. `docker compose down -v` deletes those volumes and
-their data.
+From `D:\workspace\Lara`, stop just WordPress with
+`docker compose --env-file .\Lara_webhook\.env stop wordpress`. The main
+Compose project can also manage the other Lara services.
