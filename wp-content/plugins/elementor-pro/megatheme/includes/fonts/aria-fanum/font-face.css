@@ -1,0 +1,19 @@
+/**
+ * Aria Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: ARIA-PRO
+ */
+
+/* Upright */
+@font-face { font-family:'Aria FaNum'; src:url('AriaWebFaNum-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria FaNum'; src:url('AriaWebFaNum-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria FaNum'; src:url('AriaWebFaNum-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria FaNum'; src:url('AriaWebFaNum-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria FaNum'; src:url('AriaWebFaNum-Heavy.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria FaNum'; src:url('AriaWebFaNum-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria FaNum'; src:url('AriaWebFaNum-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria FaNum'; src:url('AriaWebFaNum-Normal.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria FaNum'; src:url('AriaWebFaNum-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria FaNum'; src:url('AriaWebFaNum-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria FaNum'; src:url('AriaWebFaNum-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria FaNum'; src:url('AriaWebFaNum-UltraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }

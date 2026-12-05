@@ -1,0 +1,15 @@
+/**
+ * Farhang2 Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: YTSMNQ
+ */
+
+@font-face { font-family:'Farhang Dot1'; src:url('FarhangDot1-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1'; src:url('FarhangDot1-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1'; src:url('FarhangDot1-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1'; src:url('FarhangDot1-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1'; src:url('FarhangDot1-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1'; src:url('FarhangDot1-DemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1'; src:url('FarhangDot1-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1'; src:url('FarhangDot1-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1'; src:url('FarhangDot1-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }

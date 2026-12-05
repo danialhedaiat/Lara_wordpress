@@ -1,0 +1,35 @@
+/**
+ * Anjoman Max Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: VBBZD6
+ */
+
+/* Upright */
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-ExLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-ExBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-Hv.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-Black.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-ExBlack.woff2') format('woff2'); font-weight:960; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-SuperHv.woff2') format('woff2'); font-weight:970; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-Fat.woff2') format('woff2'); font-weight:980; font-style:normal; font-display:swap; }
+
+/* Italic */
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-ThinIt.woff2') format('woff2'); font-weight:100; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-ExLightIt.woff2') format('woff2'); font-weight:200; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-LightIt.woff2') format('woff2'); font-weight:300; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-It.woff2') format('woff2'); font-weight:400; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-MediumIt.woff2') format('woff2'); font-weight:500; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-SemiBoldIt.woff2') format('woff2'); font-weight:600; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-BoldIt.woff2') format('woff2'); font-weight:700; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-ExBoldIt.woff2') format('woff2'); font-weight:800; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-HvIt.woff2') format('woff2'); font-weight:900; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-BlackIt.woff2') format('woff2'); font-weight:950; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-ExBlackIt.woff2') format('woff2'); font-weight:960; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-SuperHvIt.woff2') format('woff2'); font-weight:970; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('AnjomanMax-FatIt.woff2') format('woff2'); font-weight:980; font-style:italic; font-display:swap; }

@@ -1,0 +1,35 @@
+/**
+ * Anjoman Max Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: VBBZD6
+ */
+
+/* Upright */
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnThin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnExLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnLight.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-Cn.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnMedium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnSemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnBold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnExBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnHv.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnBlack.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnExBlack.woff2') format('woff2'); font-weight:960; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnSuperHv.woff2') format('woff2'); font-weight:970; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnFat.woff2') format('woff2'); font-weight:980; font-style:normal; font-display:swap; }
+
+/* Italic */
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnThinIt.woff2') format('woff2'); font-weight:100; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnExLightIt.woff2') format('woff2'); font-weight:200; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnLightIt.woff2') format('woff2'); font-weight:300; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnIt.woff2') format('woff2'); font-weight:400; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnMediumIt.woff2') format('woff2'); font-weight:500; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnSemiBoldIt.woff2') format('woff2'); font-weight:600; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnBoldIt.woff2') format('woff2'); font-weight:700; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnExBoldIt.woff2') format('woff2'); font-weight:800; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnHvIt.woff2') format('woff2'); font-weight:900; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnBlackIt.woff2') format('woff2'); font-weight:950; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnExBlackIt.woff2') format('woff2'); font-weight:960; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnSuperHvIt.woff2') format('woff2'); font-weight:970; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('AnjomanMaxNoEn-CnFatIt.woff2') format('woff2'); font-weight:980; font-style:italic; font-display:swap; }

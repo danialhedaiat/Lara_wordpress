@@ -1,0 +1,35 @@
+/**
+ * Anjoman Max Joined Dots Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: VBBZD6
+ */
+
+/* Upright */
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-ExLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-ExBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-Hv.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-Black.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-ExBlack.woff2') format('woff2'); font-weight:960; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-SuperHv.woff2') format('woff2'); font-weight:970; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-Fat.woff2') format('woff2'); font-weight:980; font-style:normal; font-display:swap; }
+
+/* Italic */
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-ThinIt.woff2') format('woff2'); font-weight:100; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-ExLightIt.woff2') format('woff2'); font-weight:200; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-LightIt.woff2') format('woff2'); font-weight:300; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-It.woff2') format('woff2'); font-weight:400; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-MediumIt.woff2') format('woff2'); font-weight:500; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-SemiBoldIt.woff2') format('woff2'); font-weight:600; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-BoldIt.woff2') format('woff2'); font-weight:700; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-ExBoldIt.woff2') format('woff2'); font-weight:800; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-HvIt.woff2') format('woff2'); font-weight:900; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-BlackIt.woff2') format('woff2'); font-weight:950; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-ExBlackIt.woff2') format('woff2'); font-weight:960; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-SuperHvIt.woff2') format('woff2'); font-weight:970; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('AnjomanMaxC-FatIt.woff2') format('woff2'); font-weight:980; font-style:italic; font-display:swap; }

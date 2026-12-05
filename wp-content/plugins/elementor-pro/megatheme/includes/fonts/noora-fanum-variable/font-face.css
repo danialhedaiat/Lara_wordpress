@@ -1,0 +1,15 @@
+/**
+ * Noora Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: 8UHA2M
+ */
+
+/* Variable font — wght axis 200-800, DSTY axis for contrast */
+@font-face {
+  font-family: 'Noora FaNum Variable';
+  src: url('Noora-FD-VF[DSTY,wght].woff2') format('woff2 supports variations'),
+       url('Noora-FD-VF[DSTY,wght].woff2') format('woff2-variations');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}

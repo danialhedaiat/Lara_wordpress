@@ -1,0 +1,14 @@
+/**
+ * PELAK Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: 2U3HG8
+ */
+
+@font-face { font-family:'PELAK NoEn'; src:url('PelakNoEng-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK NoEn'; src:url('PelakNoEng-light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK NoEn'; src:url('PelakNoEng-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK NoEn'; src:url('PelakNoEng-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK NoEn'; src:url('PelakNoEng-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK NoEn'; src:url('PelakNoEng-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK NoEn'; src:url('PelakNoEng-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK NoEn'; src:url('PelakNoEng-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }

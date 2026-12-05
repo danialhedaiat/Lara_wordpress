@@ -1,0 +1,13 @@
+/**
+ * Noora Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: 8UHA2M
+ */
+
+@font-face { font-family:'Noora FaNum'; src:url('Noora-FD-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora FaNum'; src:url('Noora-FD-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora FaNum'; src:url('Noora-FD-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora FaNum'; src:url('Noora-FD-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora FaNum'; src:url('Noora-FD-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora FaNum'; src:url('Noora-FD-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora FaNum'; src:url('Noora-FD-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }

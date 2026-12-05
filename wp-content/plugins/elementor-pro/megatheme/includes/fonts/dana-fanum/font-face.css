@@ -1,0 +1,17 @@
+/**
+ * Dana Pro 10-weight
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: YQZRW5
+ */
+
+/* Upright */
+@font-face { font-family:'Dana FaNum'; src:url('DanaFaNum-Hairline.woff2') format('woff2'); font-weight:50; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana FaNum'; src:url('DanaFaNum-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana FaNum'; src:url('DanaFaNum-UltraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana FaNum'; src:url('DanaFaNum-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana FaNum'; src:url('DanaFaNum-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana FaNum'; src:url('DanaFaNum-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana FaNum'; src:url('DanaFaNum-DemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana FaNum'; src:url('DanaFaNum-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana FaNum'; src:url('DanaFaNum-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana FaNum'; src:url('DanaFaNum-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }

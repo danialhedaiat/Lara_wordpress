@@ -1,0 +1,1275 @@
+/**
+ * Anjoman Max Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: VBBZD6
+ */
+
+/* Upright */
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-ExLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-ExBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-Hv.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-Black.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-ExBlack.woff2') format('woff2'); font-weight:960; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-SuperHv.woff2') format('woff2'); font-weight:970; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-Fat.woff2') format('woff2'); font-weight:980; font-style:normal; font-display:swap; }
+
+/* Italic */
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-ThinIt.woff2') format('woff2'); font-weight:100; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-ExLightIt.woff2') format('woff2'); font-weight:200; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-LightIt.woff2') format('woff2'); font-weight:300; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-It.woff2') format('woff2'); font-weight:400; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-MediumIt.woff2') format('woff2'); font-weight:500; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-SemiBoldIt.woff2') format('woff2'); font-weight:600; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-BoldIt.woff2') format('woff2'); font-weight:700; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-ExBoldIt.woff2') format('woff2'); font-weight:800; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-HvIt.woff2') format('woff2'); font-weight:900; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-BlackIt.woff2') format('woff2'); font-weight:950; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-ExBlackIt.woff2') format('woff2'); font-weight:960; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-SuperHvIt.woff2') format('woff2'); font-weight:970; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman'; src:url('anjoman/AnjomanMax-FatIt.woff2') format('woff2'); font-weight:980; font-style:italic; font-display:swap; }
+/**
+ * Anjoman Max Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: VBBZD6
+ */
+
+/* Upright */
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnThin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnExLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnLight.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-Cn.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnMedium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnSemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnBold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnExBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnHv.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnBlack.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnExBlack.woff2') format('woff2'); font-weight:960; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnSuperHv.woff2') format('woff2'); font-weight:970; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnFat.woff2') format('woff2'); font-weight:980; font-style:normal; font-display:swap; }
+
+/* Italic */
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnThinIt.woff2') format('woff2'); font-weight:100; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnExLightIt.woff2') format('woff2'); font-weight:200; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnLightIt.woff2') format('woff2'); font-weight:300; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnIt.woff2') format('woff2'); font-weight:400; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnMediumIt.woff2') format('woff2'); font-weight:500; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnSemiBoldIt.woff2') format('woff2'); font-weight:600; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnBoldIt.woff2') format('woff2'); font-weight:700; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnExBoldIt.woff2') format('woff2'); font-weight:800; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnHvIt.woff2') format('woff2'); font-weight:900; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnBlackIt.woff2') format('woff2'); font-weight:950; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnExBlackIt.woff2') format('woff2'); font-weight:960; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnSuperHvIt.woff2') format('woff2'); font-weight:970; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed'; src:url('anjoman-condensed/AnjomanMax-CnFatIt.woff2') format('woff2'); font-weight:980; font-style:italic; font-display:swap; }
+/**
+ * Anjoman Max Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: VBBZD6
+ */
+
+/* Upright */
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-ExLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-ExBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-Hv.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-Black.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-ExBlack.woff2') format('woff2'); font-weight:960; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-SuperHv.woff2') format('woff2'); font-weight:970; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-Fat.woff2') format('woff2'); font-weight:980; font-style:normal; font-display:swap; }
+
+/* Italic */
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-ThinIt.woff2') format('woff2'); font-weight:100; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-ExLightIt.woff2') format('woff2'); font-weight:200; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-LightIt.woff2') format('woff2'); font-weight:300; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-It.woff2') format('woff2'); font-weight:400; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-MediumIt.woff2') format('woff2'); font-weight:500; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-SemiBoldIt.woff2') format('woff2'); font-weight:600; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-BoldIt.woff2') format('woff2'); font-weight:700; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-ExBoldIt.woff2') format('woff2'); font-weight:800; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-HvIt.woff2') format('woff2'); font-weight:900; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-BlackIt.woff2') format('woff2'); font-weight:950; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-ExBlackIt.woff2') format('woff2'); font-weight:960; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-SuperHvIt.woff2') format('woff2'); font-weight:970; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman FaNum'; src:url('anjoman-fanum/AnjomanMaxFN-FatIt.woff2') format('woff2'); font-weight:980; font-style:italic; font-display:swap; }
+/**
+ * Anjoman Max Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: VBBZD6
+ */
+
+/* Upright */
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnThin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnExLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnLight.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-Cn.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnMedium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnSemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnBold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnExBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnHv.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnBlack.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnExBlack.woff2') format('woff2'); font-weight:960; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnSuperHv.woff2') format('woff2'); font-weight:970; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnFat.woff2') format('woff2'); font-weight:980; font-style:normal; font-display:swap; }
+
+/* Italic */
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnThinIt.woff2') format('woff2'); font-weight:100; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnExLightIt.woff2') format('woff2'); font-weight:200; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnLightIt.woff2') format('woff2'); font-weight:300; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnIt.woff2') format('woff2'); font-weight:400; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnMediumIt.woff2') format('woff2'); font-weight:500; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnSemiBoldIt.woff2') format('woff2'); font-weight:600; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnBoldIt.woff2') format('woff2'); font-weight:700; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnExBoldIt.woff2') format('woff2'); font-weight:800; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnHvIt.woff2') format('woff2'); font-weight:900; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnBlackIt.woff2') format('woff2'); font-weight:950; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnExBlackIt.woff2') format('woff2'); font-weight:960; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnSuperHvIt.woff2') format('woff2'); font-weight:970; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed FaNum'; src:url('anjoman-condensed-fanum/AnjomanMaxFN-CnFatIt.woff2') format('woff2'); font-weight:980; font-style:italic; font-display:swap; }
+/**
+ * Anjoman Max Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: VBBZD6
+ */
+
+/* Upright */
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-ExLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-ExBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-Hv.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-Black.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-ExBlack.woff2') format('woff2'); font-weight:960; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-SuperHv.woff2') format('woff2'); font-weight:970; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-Fat.woff2') format('woff2'); font-weight:980; font-style:normal; font-display:swap; }
+
+/* Italic */
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-ThinIt.woff2') format('woff2'); font-weight:100; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-ExLightIt.woff2') format('woff2'); font-weight:200; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-LightIt.woff2') format('woff2'); font-weight:300; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-It.woff2') format('woff2'); font-weight:400; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-MediumIt.woff2') format('woff2'); font-weight:500; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-SemiBoldIt.woff2') format('woff2'); font-weight:600; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-BoldIt.woff2') format('woff2'); font-weight:700; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-ExBoldIt.woff2') format('woff2'); font-weight:800; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-HvIt.woff2') format('woff2'); font-weight:900; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-BlackIt.woff2') format('woff2'); font-weight:950; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-ExBlackIt.woff2') format('woff2'); font-weight:960; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-SuperHvIt.woff2') format('woff2'); font-weight:970; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman NoEn'; src:url('anjoman-noen/AnjomanMaxNoEn-FatIt.woff2') format('woff2'); font-weight:980; font-style:italic; font-display:swap; }
+/**
+ * Anjoman Max Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: VBBZD6
+ */
+
+/* Upright */
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnThin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnExLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnLight.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-Cn.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnMedium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnSemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnBold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnExBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnHv.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnBlack.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnExBlack.woff2') format('woff2'); font-weight:960; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnSuperHv.woff2') format('woff2'); font-weight:970; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnFat.woff2') format('woff2'); font-weight:980; font-style:normal; font-display:swap; }
+
+/* Italic */
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnThinIt.woff2') format('woff2'); font-weight:100; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnExLightIt.woff2') format('woff2'); font-weight:200; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnLightIt.woff2') format('woff2'); font-weight:300; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnIt.woff2') format('woff2'); font-weight:400; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnMediumIt.woff2') format('woff2'); font-weight:500; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnSemiBoldIt.woff2') format('woff2'); font-weight:600; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnBoldIt.woff2') format('woff2'); font-weight:700; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnExBoldIt.woff2') format('woff2'); font-weight:800; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnHvIt.woff2') format('woff2'); font-weight:900; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnBlackIt.woff2') format('woff2'); font-weight:950; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnExBlackIt.woff2') format('woff2'); font-weight:960; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnSuperHvIt.woff2') format('woff2'); font-weight:970; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed NoEn'; src:url('anjoman-condensed-noen/AnjomanMaxNoEn-CnFatIt.woff2') format('woff2'); font-weight:980; font-style:italic; font-display:swap; }
+/**
+ * Anjoman Max Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: VBBZD6
+ */
+
+/* Variable font */
+@font-face {
+  font-family: 'Anjoman Variable';
+  src: url('anjoman-variable/AnjomanMaxVF.woff2') format('woff2 supports variations'),
+       url('anjoman-variable/AnjomanMaxVF.woff2') format('woff2-variations');
+  font-weight: 100 980;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Variable font */
+  /* Light weights only */
+@font-face {
+  font-family: 'Anjoman Light Variable';
+  src: url('anjoman-variable/AnjomanMaxLightVF.woff2') format('woff2 supports variations'),
+       url('anjoman-variable/AnjomanMaxLightVF.woff2') format('woff2-variations');
+  font-weight: 100 300;
+  font-style: normal;
+  font-display: swap;
+}
+/**
+ * Anjoman Max Circle Dots Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: VBBZD6
+ */
+
+/* Upright */
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-ExLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-ExBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-Hv.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-Black.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-ExBlack.woff2') format('woff2'); font-weight:960; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-SuperHv.woff2') format('woff2'); font-weight:970; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-Fat.woff2') format('woff2'); font-weight:980; font-style:normal; font-display:swap; }
+
+/* Italic */
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-ThinIt.woff2') format('woff2'); font-weight:100; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-ExLightIt.woff2') format('woff2'); font-weight:200; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-LightIt.woff2') format('woff2'); font-weight:300; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-It.woff2') format('woff2'); font-weight:400; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-MediumIt.woff2') format('woff2'); font-weight:500; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-SemiBoldIt.woff2') format('woff2'); font-weight:600; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-BoldIt.woff2') format('woff2'); font-weight:700; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-ExBoldIt.woff2') format('woff2'); font-weight:800; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-HvIt.woff2') format('woff2'); font-weight:900; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-BlackIt.woff2') format('woff2'); font-weight:950; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-ExBlackIt.woff2') format('woff2'); font-weight:960; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-SuperHvIt.woff2') format('woff2'); font-weight:970; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotA'; src:url('anjoman-dota/AnjomanMaxA-FatIt.woff2') format('woff2'); font-weight:980; font-style:italic; font-display:swap; }
+/**
+ * Anjoman Max Circle Dots Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: VBBZD6
+ */
+
+/* Upright */
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnThin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnExLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnLight.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-Cn.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnMedium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnSemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnBold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnExBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnHv.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnBlack.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnExBlack.woff2') format('woff2'); font-weight:960; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnSuperHv.woff2') format('woff2'); font-weight:970; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnFat.woff2') format('woff2'); font-weight:980; font-style:normal; font-display:swap; }
+
+/* Italic */
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnThinIt.woff2') format('woff2'); font-weight:100; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnExLightIt.woff2') format('woff2'); font-weight:200; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnLightIt.woff2') format('woff2'); font-weight:300; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnIt.woff2') format('woff2'); font-weight:400; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnMediumIt.woff2') format('woff2'); font-weight:500; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnSemiBoldIt.woff2') format('woff2'); font-weight:600; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnBoldIt.woff2') format('woff2'); font-weight:700; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnExBoldIt.woff2') format('woff2'); font-weight:800; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnHvIt.woff2') format('woff2'); font-weight:900; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnBlackIt.woff2') format('woff2'); font-weight:950; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnExBlackIt.woff2') format('woff2'); font-weight:960; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnSuperHvIt.woff2') format('woff2'); font-weight:970; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotA'; src:url('anjoman-condensed-dota/AnjomanMaxA-CnFatIt.woff2') format('woff2'); font-weight:980; font-style:italic; font-display:swap; }
+/**
+ * Anjoman Max Square Dots Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: VBBZD6
+ */
+
+/* Upright */
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-ExLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-ExBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-Hv.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-Black.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-ExBlack.woff2') format('woff2'); font-weight:960; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-SuperHv.woff2') format('woff2'); font-weight:970; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-Fat.woff2') format('woff2'); font-weight:980; font-style:normal; font-display:swap; }
+
+/* Italic */
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-ThinIt.woff2') format('woff2'); font-weight:100; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-ExLightIt.woff2') format('woff2'); font-weight:200; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-LightIt.woff2') format('woff2'); font-weight:300; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-It.woff2') format('woff2'); font-weight:400; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-MediumIt.woff2') format('woff2'); font-weight:500; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-SemiBoldIt.woff2') format('woff2'); font-weight:600; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-BoldIt.woff2') format('woff2'); font-weight:700; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-ExBoldIt.woff2') format('woff2'); font-weight:800; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-HvIt.woff2') format('woff2'); font-weight:900; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-BlackIt.woff2') format('woff2'); font-weight:950; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-ExBlackIt.woff2') format('woff2'); font-weight:960; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-SuperHvIt.woff2') format('woff2'); font-weight:970; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotB'; src:url('anjoman-dotb/AnjomanMaxB-FatIt.woff2') format('woff2'); font-weight:980; font-style:italic; font-display:swap; }
+/**
+ * Anjoman Max Square Dots Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: VBBZD6
+ */
+
+/* Upright */
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnThin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnExLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnLight.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-Cn.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnMedium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnSemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnBold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnExBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnHv.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnBlack.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnExBlack.woff2') format('woff2'); font-weight:960; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnSuperHv.woff2') format('woff2'); font-weight:970; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnFat.woff2') format('woff2'); font-weight:980; font-style:normal; font-display:swap; }
+
+/* Italic */
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnThinIt.woff2') format('woff2'); font-weight:100; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnExLightIt.woff2') format('woff2'); font-weight:200; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnLightIt.woff2') format('woff2'); font-weight:300; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnIt.woff2') format('woff2'); font-weight:400; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnMediumIt.woff2') format('woff2'); font-weight:500; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnSemiBoldIt.woff2') format('woff2'); font-weight:600; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnBoldIt.woff2') format('woff2'); font-weight:700; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnExBoldIt.woff2') format('woff2'); font-weight:800; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnHvIt.woff2') format('woff2'); font-weight:900; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnBlackIt.woff2') format('woff2'); font-weight:950; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnExBlackIt.woff2') format('woff2'); font-weight:960; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnSuperHvIt.woff2') format('woff2'); font-weight:970; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotB'; src:url('anjoman-condensed-dotb/AnjomanMaxB-CnFatIt.woff2') format('woff2'); font-weight:980; font-style:italic; font-display:swap; }
+/**
+ * Anjoman Max Joined Dots Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: VBBZD6
+ */
+
+/* Upright */
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-ExLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-ExBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-Hv.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-Black.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-ExBlack.woff2') format('woff2'); font-weight:960; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-SuperHv.woff2') format('woff2'); font-weight:970; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-Fat.woff2') format('woff2'); font-weight:980; font-style:normal; font-display:swap; }
+
+/* Italic */
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-ThinIt.woff2') format('woff2'); font-weight:100; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-ExLightIt.woff2') format('woff2'); font-weight:200; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-LightIt.woff2') format('woff2'); font-weight:300; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-It.woff2') format('woff2'); font-weight:400; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-MediumIt.woff2') format('woff2'); font-weight:500; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-SemiBoldIt.woff2') format('woff2'); font-weight:600; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-BoldIt.woff2') format('woff2'); font-weight:700; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-ExBoldIt.woff2') format('woff2'); font-weight:800; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-HvIt.woff2') format('woff2'); font-weight:900; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-BlackIt.woff2') format('woff2'); font-weight:950; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-ExBlackIt.woff2') format('woff2'); font-weight:960; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-SuperHvIt.woff2') format('woff2'); font-weight:970; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman DotC'; src:url('anjoman-dotc/AnjomanMaxC-FatIt.woff2') format('woff2'); font-weight:980; font-style:italic; font-display:swap; }
+/**
+ * Anjoman Max Joined Dots Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: VBBZD6
+ */
+
+/* Upright */
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnThin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnExLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnLight.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-Cn.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnMedium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnSemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnBold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnExBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnHv.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnBlack.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnExBlack.woff2') format('woff2'); font-weight:960; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnSuperHv.woff2') format('woff2'); font-weight:970; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnFat.woff2') format('woff2'); font-weight:980; font-style:normal; font-display:swap; }
+
+/* Italic */
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnThinIt.woff2') format('woff2'); font-weight:100; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnExLightIt.woff2') format('woff2'); font-weight:200; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnLightIt.woff2') format('woff2'); font-weight:300; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnIt.woff2') format('woff2'); font-weight:400; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnMediumIt.woff2') format('woff2'); font-weight:500; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnSemiBoldIt.woff2') format('woff2'); font-weight:600; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnBoldIt.woff2') format('woff2'); font-weight:700; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnExBoldIt.woff2') format('woff2'); font-weight:800; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnHvIt.woff2') format('woff2'); font-weight:900; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnBlackIt.woff2') format('woff2'); font-weight:950; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnExBlackIt.woff2') format('woff2'); font-weight:960; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnSuperHvIt.woff2') format('woff2'); font-weight:970; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('anjoman-condensed-dotc/AnjomanMaxC-CnFatIt.woff2') format('woff2'); font-weight:980; font-style:italic; font-display:swap; }
+/**
+ * Aria Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: ARIA-PRO
+ */
+
+/* Upright */
+@font-face { font-family:'Aria'; src:url('aria/AriaWeb-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria'; src:url('aria/AriaWeb-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria'; src:url('aria/AriaWeb-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria'; src:url('aria/AriaWeb-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria'; src:url('aria/AriaWeb-Heavy.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria'; src:url('aria/AriaWeb-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria'; src:url('aria/AriaWeb-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria'; src:url('aria/AriaWeb-Normal.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria'; src:url('aria/AriaWeb-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria'; src:url('aria/AriaWeb-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria'; src:url('aria/AriaWeb-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria'; src:url('aria/AriaWeb-UltraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+/**
+ * Aria Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: ARIA-PRO
+ */
+
+/* Upright */
+@font-face { font-family:'Aria FaNum'; src:url('aria-fanum/AriaWebFaNum-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria FaNum'; src:url('aria-fanum/AriaWebFaNum-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria FaNum'; src:url('aria-fanum/AriaWebFaNum-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria FaNum'; src:url('aria-fanum/AriaWebFaNum-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria FaNum'; src:url('aria-fanum/AriaWebFaNum-Heavy.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria FaNum'; src:url('aria-fanum/AriaWebFaNum-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria FaNum'; src:url('aria-fanum/AriaWebFaNum-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria FaNum'; src:url('aria-fanum/AriaWebFaNum-Normal.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria FaNum'; src:url('aria-fanum/AriaWebFaNum-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria FaNum'; src:url('aria-fanum/AriaWebFaNum-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria FaNum'; src:url('aria-fanum/AriaWebFaNum-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria FaNum'; src:url('aria-fanum/AriaWebFaNum-UltraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+/**
+ * Aria Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: ARIA-PRO
+ */
+
+/* Upright */
+@font-face { font-family:'Aria NoEn'; src:url('aria-noen/AriaWebNoEng-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria NoEn'; src:url('aria-noen/AriaWebNoEng-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria NoEn'; src:url('aria-noen/AriaWebNoEng-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria NoEn'; src:url('aria-noen/AriaWebNoEng-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria NoEn'; src:url('aria-noen/AriaWebNoEng-Heavy.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria NoEn'; src:url('aria-noen/AriaWebNoEng-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria NoEn'; src:url('aria-noen/AriaWebNoEng-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria NoEn'; src:url('aria-noen/AriaWebNoEng-Normal.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria NoEn'; src:url('aria-noen/AriaWebNoEng-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria NoEn'; src:url('aria-noen/AriaWebNoEng-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria NoEn'; src:url('aria-noen/AriaWebNoEng-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria NoEn'; src:url('aria-noen/AriaWebNoEng-UltraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+/**
+ * Dana Pro 10-weight
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: YQZRW5
+ */
+
+/* Variable font */
+@font-face {
+  font-family: 'Dana Variable';
+  src: url('dana/DanaVF.woff2') format('woff2 supports variations'),
+       url('dana/DanaVF.woff2') format('woff2-variations');
+  font-weight: 50 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Upright */
+@font-face { font-family:'Dana'; src:url('dana/Dana-Hairline.woff2') format('woff2'); font-weight:50; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana'; src:url('dana/Dana-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana'; src:url('dana/Dana-UltraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana'; src:url('dana/Dana-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana'; src:url('dana/Dana-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana'; src:url('dana/Dana-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana'; src:url('dana/Dana-DemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana'; src:url('dana/Dana-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana'; src:url('dana/Dana-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana'; src:url('dana/Dana-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/**
+ * Dana Pro 10-weight
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: YQZRW5
+ */
+
+/* Upright */
+@font-face { font-family:'Dana FaNum'; src:url('dana-fanum/DanaFaNum-Hairline.woff2') format('woff2'); font-weight:50; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana FaNum'; src:url('dana-fanum/DanaFaNum-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana FaNum'; src:url('dana-fanum/DanaFaNum-UltraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana FaNum'; src:url('dana-fanum/DanaFaNum-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana FaNum'; src:url('dana-fanum/DanaFaNum-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana FaNum'; src:url('dana-fanum/DanaFaNum-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana FaNum'; src:url('dana-fanum/DanaFaNum-DemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana FaNum'; src:url('dana-fanum/DanaFaNum-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana FaNum'; src:url('dana-fanum/DanaFaNum-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana FaNum'; src:url('dana-fanum/DanaFaNum-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/**
+ * Dana Pro 10-weight
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: YQZRW5
+ */
+
+/* Upright */
+@font-face { font-family:'Dana NoEn'; src:url('dana-noen/DanaNoEn-Hairline.woff2') format('woff2'); font-weight:50; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana NoEn'; src:url('dana-noen/DanaNoEn-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana NoEn'; src:url('dana-noen/DanaNoEn-UltraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana NoEn'; src:url('dana-noen/DanaNoEn-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana NoEn'; src:url('dana-noen/DanaNoEn-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana NoEn'; src:url('dana-noen/DanaNoEn-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana NoEn'; src:url('dana-noen/DanaNoEn-DemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana NoEn'; src:url('dana-noen/DanaNoEn-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana NoEn'; src:url('dana-noen/DanaNoEn-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana NoEn'; src:url('dana-noen/DanaNoEn-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/**
+ * Farhang2 Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: YTSMNQ
+ */
+
+@font-face { font-family:'Farhang2'; src:url('farhang2/Farhang2-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang2'; src:url('farhang2/Farhang2-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang2'; src:url('farhang2/Farhang2-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang2'; src:url('farhang2/Farhang2-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang2'; src:url('farhang2/Farhang2-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang2'; src:url('farhang2/Farhang2-DemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang2'; src:url('farhang2/Farhang2-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang2'; src:url('farhang2/Farhang2-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang2'; src:url('farhang2/Farhang2-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/**
+ * Farhang2 Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: YTSMNQ
+ */
+
+@font-face { font-family:'Farhang2 FaNum'; src:url('farhang2-fanum/Farhang2FaNum-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang2 FaNum'; src:url('farhang2-fanum/Farhang2FaNum-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang2 FaNum'; src:url('farhang2-fanum/Farhang2FaNum-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang2 FaNum'; src:url('farhang2-fanum/Farhang2FaNum-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang2 FaNum'; src:url('farhang2-fanum/Farhang2FaNum-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang2 FaNum'; src:url('farhang2-fanum/Farhang2FaNum-DemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang2 FaNum'; src:url('farhang2-fanum/Farhang2FaNum-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang2 FaNum'; src:url('farhang2-fanum/Farhang2FaNum-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang2 FaNum'; src:url('farhang2-fanum/Farhang2FaNum-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/**
+ * Farhang2 Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: YTSMNQ
+ */
+
+@font-face { font-family:'Farhang Dot1'; src:url('farhang2dot1/FarhangDot1-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1'; src:url('farhang2dot1/FarhangDot1-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1'; src:url('farhang2dot1/FarhangDot1-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1'; src:url('farhang2dot1/FarhangDot1-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1'; src:url('farhang2dot1/FarhangDot1-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1'; src:url('farhang2dot1/FarhangDot1-DemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1'; src:url('farhang2dot1/FarhangDot1-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1'; src:url('farhang2dot1/FarhangDot1-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1'; src:url('farhang2dot1/FarhangDot1-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/**
+ * Farhang2 Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: YTSMNQ
+ */
+
+@font-face { font-family:'Farhang Dot1 FaNum'; src:url('farhang2dot1-fanum/FarhangDot1FaNum-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1 FaNum'; src:url('farhang2dot1-fanum/FarhangDot1FaNum-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1 FaNum'; src:url('farhang2dot1-fanum/FarhangDot1FaNum-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1 FaNum'; src:url('farhang2dot1-fanum/FarhangDot1FaNum-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1 FaNum'; src:url('farhang2dot1-fanum/FarhangDot1FaNum-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1 FaNum'; src:url('farhang2dot1-fanum/FarhangDot1FaNum-DemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1 FaNum'; src:url('farhang2dot1-fanum/FarhangDot1FaNum-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1 FaNum'; src:url('farhang2dot1-fanum/FarhangDot1FaNum-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1 FaNum'; src:url('farhang2dot1-fanum/FarhangDot1FaNum-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/**
+ * IRANSansX Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: 5BX4MK
+ */
+
+/* Variable font */
+@font-face {
+  font-family: 'IRANSansX Variable';
+  src: url('iransansx/IRANSansXV.woff2') format('woff2 supports variations'),
+       url('iransansx/IRANSansXV.woff2') format('woff2-variations');
+  font-weight: 100 1000;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face { font-family:'IRANSansX'; src:url('iransansx/IRANSansX-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX'; src:url('iransansx/IRANSansX-UltraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX'; src:url('iransansx/IRANSansX-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX'; src:url('iransansx/IRANSansX-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX'; src:url('iransansx/IRANSansX-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX'; src:url('iransansx/IRANSansX-DemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX'; src:url('iransansx/IRANSansX-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX'; src:url('iransansx/IRANSansX-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX'; src:url('iransansx/IRANSansX-Heavy.woff2') format('woff2'); font-weight:850; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX'; src:url('iransansx/IRANSansX-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX'; src:url('iransansx/IRANSansX-ExtraBlack.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+/**
+ * IRANSansX Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: 5BX4MK
+ */
+
+@font-face { font-family:'IRANSansX FaNum'; src:url('iransansx-fanum/IRANSansXFaNum-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX FaNum'; src:url('iransansx-fanum/IRANSansXFaNum-UltraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX FaNum'; src:url('iransansx-fanum/IRANSansXFaNum-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX FaNum'; src:url('iransansx-fanum/IRANSansXFaNum-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX FaNum'; src:url('iransansx-fanum/IRANSansXFaNum-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX FaNum'; src:url('iransansx-fanum/IRANSansXFaNum-DemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX FaNum'; src:url('iransansx-fanum/IRANSansXFaNum-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX FaNum'; src:url('iransansx-fanum/IRANSansXFaNum-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX FaNum'; src:url('iransansx-fanum/IRANSansXFaNum-Heavy.woff2') format('woff2'); font-weight:850; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX FaNum'; src:url('iransansx-fanum/IRANSansXFaNum-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX FaNum'; src:url('iransansx-fanum/IRANSansXFaNum-ExtraBlack.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+/**
+ * IRANSansX Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: 5BX4MK
+ */
+
+@font-face { font-family:'IRANSansX NoEn'; src:url('iransansx-noen/IRANSansXNoEn-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn'; src:url('iransansx-noen/IRANSansXNoEn-UltraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn'; src:url('iransansx-noen/IRANSansXNoEn-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn'; src:url('iransansx-noen/IRANSansXNoEn-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn'; src:url('iransansx-noen/IRANSansXNoEn-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn'; src:url('iransansx-noen/IRANSansXNoEn-DemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn'; src:url('iransansx-noen/IRANSansXNoEn-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn'; src:url('iransansx-noen/IRANSansXNoEn-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn'; src:url('iransansx-noen/IRANSansXNoEn-Heavy.woff2') format('woff2'); font-weight:850; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn'; src:url('iransansx-noen/IRANSansXNoEn-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn'; src:url('iransansx-noen/IRANSansXNoEn-ExtraBlack.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+/**
+ * IRANSansX Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: 5BX4MK
+ */
+
+@font-face { font-family:'IRANSansX Dot4'; src:url('iransansx-dot4/IRANSansX-ThinD4.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX Dot4'; src:url('iransansx-dot4/IRANSansX-UltraLightD4.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX Dot4'; src:url('iransansx-dot4/IRANSansX-LightD4.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX Dot4'; src:url('iransansx-dot4/IRANSansX-RegularD4.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX Dot4'; src:url('iransansx-dot4/IRANSansX-MediumD4.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX Dot4'; src:url('iransansx-dot4/IRANSansX-DemiBoldD4.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX Dot4'; src:url('iransansx-dot4/IRANSansX-BoldD4.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX Dot4'; src:url('iransansx-dot4/IRANSansX-ExtraBoldD4.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX Dot4'; src:url('iransansx-dot4/IRANSansX-HeavyD4.woff2') format('woff2'); font-weight:850; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX Dot4'; src:url('iransansx-dot4/IRANSansX-BlackD4.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX Dot4'; src:url('iransansx-dot4/IRANSansX-ExtraBlackD4.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+/**
+ * IRANSansX Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: 5BX4MK
+ */
+
+@font-face { font-family:'IRANSansX FaNum Dot4'; src:url('iransansx-dot4-fanum/IRANSansXFaNum-ThinD4.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX FaNum Dot4'; src:url('iransansx-dot4-fanum/IRANSansXFaNum-UltraLightD4.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX FaNum Dot4'; src:url('iransansx-dot4-fanum/IRANSansXFaNum-LightD4.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX FaNum Dot4'; src:url('iransansx-dot4-fanum/IRANSansXFaNum-RegularD4.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX FaNum Dot4'; src:url('iransansx-dot4-fanum/IRANSansXFaNum-MediumD4.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX FaNum Dot4'; src:url('iransansx-dot4-fanum/IRANSansXFaNum-DemiBoldD4.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX FaNum Dot4'; src:url('iransansx-dot4-fanum/IRANSansXFaNum-BoldD4.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX FaNum Dot4'; src:url('iransansx-dot4-fanum/IRANSansXFaNum-ExtraBoldD4.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX FaNum Dot4'; src:url('iransansx-dot4-fanum/IRANSansXFaNum-HeavyD4.woff2') format('woff2'); font-weight:850; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX FaNum Dot4'; src:url('iransansx-dot4-fanum/IRANSansXFaNum-BlackD4.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX FaNum Dot4'; src:url('iransansx-dot4-fanum/IRANSansXFaNum-ExtraBlackD4.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+/**
+ * IRANSansX Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: 5BX4MK
+ */
+
+@font-face { font-family:'IRANSansX NoEn Dot4'; src:url('iransansx-dot4-noen/IRANSansXNoEn-ThinD4.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn Dot4'; src:url('iransansx-dot4-noen/IRANSansXNoEn-UltraLightD4.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn Dot4'; src:url('iransansx-dot4-noen/IRANSansXNoEn-LightD4.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn Dot4'; src:url('iransansx-dot4-noen/IRANSansXNoEn-RegularD4.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn Dot4'; src:url('iransansx-dot4-noen/IRANSansXNoEn-MediumD4.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn Dot4'; src:url('iransansx-dot4-noen/IRANSansXNoEn-DemiBoldD4.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn Dot4'; src:url('iransansx-dot4-noen/IRANSansXNoEn-BoldD4.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn Dot4'; src:url('iransansx-dot4-noen/IRANSansXNoEn-ExtraBoldD4.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn Dot4'; src:url('iransansx-dot4-noen/IRANSansXNoEn-HeavyD4.woff2') format('woff2'); font-weight:850; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn Dot4'; src:url('iransansx-dot4-noen/IRANSansXNoEn-BlackD4.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn Dot4'; src:url('iransansx-dot4-noen/IRANSansXNoEn-ExtraBlackD4.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+/**
+ * IRANSharp
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: VGGXKU
+ */
+
+@font-face { font-family:'IRANSharp'; src:url('iransharp/iransharp_light_web.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSharp'; src:url('iransharp/iransharp_regular_web.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSharp'; src:url('iransharp/iransharp_bold_web.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+/**
+ * IRANSharp
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: VGGXKU
+ */
+
+@font-face { font-family:'IRANSharp FaNum'; src:url('iransharp-fanum/iransharp_light_web.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSharp FaNum'; src:url('iransharp-fanum/iransharp_regular_web.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSharp FaNum'; src:url('iransharp-fanum/iransharp_bold_web.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+/**
+ * IRANYekanX Pro v4.0
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: VM6VH9
+ */
+
+/* Variable font */
+@font-face {
+  font-family: 'IRANYekanX Variable';
+  src: url('iranyekanx/IRANYekanXVF.woff2') format('woff2 supports variations'),
+       url('iranyekanx/IRANYekanXVF.woff2') format('woff2-variations');
+  font-weight: 100 1000;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Static weights */
+@font-face { font-family:'IRANYekanX'; src:url('iranyekanx/IRANYekanX-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX'; src:url('iranyekanx/IRANYekanX-UltraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX'; src:url('iranyekanx/IRANYekanX-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX'; src:url('iranyekanx/IRANYekanX-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX'; src:url('iranyekanx/IRANYekanX-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX'; src:url('iranyekanx/IRANYekanX-DemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX'; src:url('iranyekanx/IRANYekanX-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX'; src:url('iranyekanx/IRANYekanX-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX'; src:url('iranyekanx/IRANYekanX-Heavy.woff2') format('woff2'); font-weight:850; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX'; src:url('iranyekanx/IRANYekanX-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX'; src:url('iranyekanx/IRANYekanX-ExtraBlack.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+/**
+ * IRANYekanX Pro v4.0
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: VM6VH9
+ */
+
+@font-face { font-family:'IRANYekanX FaNum'; src:url('iranyekanx-fanum/IRANYekanXFaNum-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX FaNum'; src:url('iranyekanx-fanum/IRANYekanXFaNum-UltraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX FaNum'; src:url('iranyekanx-fanum/IRANYekanXFaNum-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX FaNum'; src:url('iranyekanx-fanum/IRANYekanXFaNum-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX FaNum'; src:url('iranyekanx-fanum/IRANYekanXFaNum-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX FaNum'; src:url('iranyekanx-fanum/IRANYekanXFaNum-DemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX FaNum'; src:url('iranyekanx-fanum/IRANYekanXFaNum-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX FaNum'; src:url('iranyekanx-fanum/IRANYekanXFaNum-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX FaNum'; src:url('iranyekanx-fanum/IRANYekanXFaNum-Heavy.woff2') format('woff2'); font-weight:850; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX FaNum'; src:url('iranyekanx-fanum/IRANYekanXFaNum-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX FaNum'; src:url('iranyekanx-fanum/IRANYekanXFaNum-ExtraBlack.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+/**
+ * IRANYekanX Pro v4.0
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: VM6VH9
+ */
+
+@font-face { font-family:'IRANYekanX NoEn'; src:url('iranyekanx-noen/IRANYekanXNoEn-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX NoEn'; src:url('iranyekanx-noen/IRANYekanXNoEn-UltraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX NoEn'; src:url('iranyekanx-noen/IRANYekanXNoEn-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX NoEn'; src:url('iranyekanx-noen/IRANYekanXNoEn-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX NoEn'; src:url('iranyekanx-noen/IRANYekanXNoEn-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX NoEn'; src:url('iranyekanx-noen/IRANYekanXNoEn-DemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX NoEn'; src:url('iranyekanx-noen/IRANYekanXNoEn-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX NoEn'; src:url('iranyekanx-noen/IRANYekanXNoEn-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX NoEn'; src:url('iranyekanx-noen/IRANYekanXNoEn-Heavy.woff2') format('woff2'); font-weight:850; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX NoEn'; src:url('iranyekanx-noen/IRANYekanXNoEn-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANYekanX NoEn'; src:url('iranyekanx-noen/IRANYekanXNoEn-ExtraBlack.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+/**
+ * IRANYekanX Pro v4.0
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: VM6VH9
+ */
+
+/* Variable font */
+@font-face {
+  font-family: 'IRANYekanX FaNum Variable';
+  src: url('iranyekanx-fanum-variable/IRANYekanXVFaNumVF.woff2') format('woff2 supports variations'),
+       url('iranyekanx-fanum-variable/IRANYekanXVFaNumVF.woff2') format('woff2-variations');
+  font-weight: 100 1000;
+  font-style: normal;
+  font-display: swap;
+}
+/**
+ * Kalameh Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: JQK3ORU7
+ */
+
+@font-face { font-family:'Kalameh'; src:url('kalameh/KalamehWeb-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh'; src:url('kalameh/KalamehWeb-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh'; src:url('kalameh/KalamehWeb-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh'; src:url('kalameh/KalamehWeb-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh'; src:url('kalameh/KalamehWeb-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh'; src:url('kalameh/KalamehWeb-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh'; src:url('kalameh/KalamehWeb-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh'; src:url('kalameh/KalamehWeb-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh'; src:url('kalameh/KalamehWeb-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/**
+ * Kalameh Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: JQK3ORU7
+ */
+
+@font-face { font-family:'Kalameh FaNum'; src:url('kalameh-fanum/KalamehWebFaNum-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh FaNum'; src:url('kalameh-fanum/KalamehWebFaNum-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh FaNum'; src:url('kalameh-fanum/KalamehWebFaNum-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh FaNum'; src:url('kalameh-fanum/KalamehWebFaNum-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh FaNum'; src:url('kalameh-fanum/KalamehWebFaNum-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh FaNum'; src:url('kalameh-fanum/KalamehWebFaNum-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh FaNum'; src:url('kalameh-fanum/KalamehWebFaNum-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh FaNum'; src:url('kalameh-fanum/KalamehWebFaNum-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh FaNum'; src:url('kalameh-fanum/KalamehWebFaNum-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/**
+ * Kalameh Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: JQK3ORU7
+ */
+
+@font-face { font-family:'Kalameh NoEn'; src:url('kalameh-noen/KalamehWebNoEn-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh NoEn'; src:url('kalameh-noen/KalamehWebNoEn-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh NoEn'; src:url('kalameh-noen/KalamehWebNoEn-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh NoEn'; src:url('kalameh-noen/KalamehWebNoEn-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh NoEn'; src:url('kalameh-noen/KalamehWebNoEn-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh NoEn'; src:url('kalameh-noen/KalamehWebNoEn-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh NoEn'; src:url('kalameh-noen/KalamehWebNoEn-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh NoEn'; src:url('kalameh-noen/KalamehWebNoEn-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Kalameh NoEn'; src:url('kalameh-noen/KalamehWebNoEn-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/**
+ * Noora Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: 8UHA2M
+ */
+
+@font-face { font-family:'Noora'; src:url('noora/Noora-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora'; src:url('noora/Noora-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora'; src:url('noora/Noora-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora'; src:url('noora/Noora-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora'; src:url('noora/Noora-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora'; src:url('noora/Noora-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora'; src:url('noora/Noora-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+/**
+ * Noora Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: 8UHA2M
+ */
+
+@font-face { font-family:'Noora FaNum'; src:url('noora-fanum/Noora-FD-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora FaNum'; src:url('noora-fanum/Noora-FD-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora FaNum'; src:url('noora-fanum/Noora-FD-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora FaNum'; src:url('noora-fanum/Noora-FD-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora FaNum'; src:url('noora-fanum/Noora-FD-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora FaNum'; src:url('noora-fanum/Noora-FD-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora FaNum'; src:url('noora-fanum/Noora-FD-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+/**
+ * Noora Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: 8UHA2M
+ */
+
+/* Variable font — wght axis 200-800, DSTY axis for contrast */
+@font-face {
+  font-family: 'Noora Variable';
+  src: url('noora-variable/Noora-VF[DSTY,wght].woff2') format('woff2 supports variations'),
+       url('noora-variable/Noora-VF[DSTY,wght].woff2') format('woff2-variations');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+/**
+ * Noora Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: 8UHA2M
+ */
+
+/* Variable font — wght axis 200-800, DSTY axis for contrast */
+@font-face {
+  font-family: 'Noora FaNum Variable';
+  src: url('noora-fanum-variable/Noora-FD-VF[DSTY,wght].woff2') format('woff2 supports variations'),
+       url('noora-fanum-variable/Noora-FD-VF[DSTY,wght].woff2') format('woff2-variations');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+/**
+ * Noora Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: 8UHA2M
+ */
+
+@font-face { font-family:'Noora DS1'; src:url('noora-ds1/Noora-DS1-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora DS1'; src:url('noora-ds1/Noora-DS1-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora DS1'; src:url('noora-ds1/Noora-DS1-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora DS1'; src:url('noora-ds1/Noora-DS1-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora DS1'; src:url('noora-ds1/Noora-DS1-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora DS1'; src:url('noora-ds1/Noora-DS1-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora DS1'; src:url('noora-ds1/Noora-DS1-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+/**
+ * Noora Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: 8UHA2M
+ */
+
+@font-face { font-family:'Noora DS2'; src:url('noora-ds2/Noora-DS2-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora DS2'; src:url('noora-ds2/Noora-DS2-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora DS2'; src:url('noora-ds2/Noora-DS2-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora DS2'; src:url('noora-ds2/Noora-DS2-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora DS2'; src:url('noora-ds2/Noora-DS2-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora DS2'; src:url('noora-ds2/Noora-DS2-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora DS2'; src:url('noora-ds2/Noora-DS2-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+/**
+ * Noora Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: 8UHA2M
+ */
+
+@font-face { font-family:'Noora DS3'; src:url('noora-ds3/Noora-DS3-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora DS3'; src:url('noora-ds3/Noora-DS3-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora DS3'; src:url('noora-ds3/Noora-DS3-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora DS3'; src:url('noora-ds3/Noora-DS3-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora DS3'; src:url('noora-ds3/Noora-DS3-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora DS3'; src:url('noora-ds3/Noora-DS3-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Noora DS3'; src:url('noora-ds3/Noora-DS3-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+/**
+ * PELAK Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: 2U3HG8
+ */
+
+@font-face { font-family:'PELAK'; src:url('pelak/Pelak-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK'; src:url('pelak/Pelak-light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK'; src:url('pelak/Pelak-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK'; src:url('pelak/Pelak-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK'; src:url('pelak/Pelak-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK'; src:url('pelak/Pelak-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK'; src:url('pelak/Pelak-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK'; src:url('pelak/Pelak-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/**
+ * PELAK Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: 2U3HG8
+ */
+
+@font-face { font-family:'PELAK FaNum'; src:url('pelak-fanum/PelakFA-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK FaNum'; src:url('pelak-fanum/PelakFA-light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK FaNum'; src:url('pelak-fanum/PelakFA-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK FaNum'; src:url('pelak-fanum/PelakFA-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK FaNum'; src:url('pelak-fanum/PelakFA-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK FaNum'; src:url('pelak-fanum/PelakFA-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK FaNum'; src:url('pelak-fanum/PelakFA-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK FaNum'; src:url('pelak-fanum/PelakFA-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/**
+ * PELAK Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: 2U3HG8
+ */
+
+@font-face { font-family:'PELAK NoEn'; src:url('pelak-noen/PelakNoEng-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK NoEn'; src:url('pelak-noen/PelakNoEng-light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK NoEn'; src:url('pelak-noen/PelakNoEng-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK NoEn'; src:url('pelak-noen/PelakNoEng-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK NoEn'; src:url('pelak-noen/PelakNoEng-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK NoEn'; src:url('pelak-noen/PelakNoEng-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK NoEn'; src:url('pelak-noen/PelakNoEng-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'PELAK NoEn'; src:url('pelak-noen/PelakNoEng-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/**
+ * Peyda 4 Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: 6TGPW4
+ */
+
+/* Variable font */
+@font-face {
+  font-family: 'Peyda Variable';
+  src: url('peyda/PeydaWebVF.woff2') format('woff2 supports variations'),
+       url('peyda/PeydaWebVF.woff2') format('woff2-variations');
+  font-weight: 100 950;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face { font-family:'Peyda'; src:url('peyda/PeydaWeb-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda'; src:url('peyda/PeydaWeb-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda'; src:url('peyda/PeydaWeb-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda'; src:url('peyda/PeydaWeb-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda'; src:url('peyda/PeydaWeb-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda'; src:url('peyda/PeydaWeb-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda'; src:url('peyda/PeydaWeb-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda'; src:url('peyda/PeydaWeb-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda'; src:url('peyda/PeydaWeb-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda'; src:url('peyda/PeydaWeb-ExtraBlack.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+/**
+ * Peyda 4 Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: 6TGPW4
+ */
+
+@font-face { font-family:'Peyda FaNum'; src:url('peyda-fanum/PeydaFaNumWeb-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda FaNum'; src:url('peyda-fanum/PeydaFaNumWeb-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda FaNum'; src:url('peyda-fanum/PeydaFaNumWeb-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda FaNum'; src:url('peyda-fanum/PeydaFaNumWeb-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda FaNum'; src:url('peyda-fanum/PeydaFaNumWeb-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda FaNum'; src:url('peyda-fanum/PeydaFaNumWeb-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda FaNum'; src:url('peyda-fanum/PeydaFaNumWeb-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda FaNum'; src:url('peyda-fanum/PeydaFaNumWeb-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda FaNum'; src:url('peyda-fanum/PeydaFaNumWeb-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda FaNum'; src:url('peyda-fanum/PeydaFaNumWeb-ExtraBlack.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+/**
+ * Peyda 4 Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: 6TGPW4
+ */
+
+@font-face { font-family:'Peyda NoEn'; src:url('peyda-noen/PeydaNoEnWeb-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda NoEn'; src:url('peyda-noen/PeydaNoEnWeb-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda NoEn'; src:url('peyda-noen/PeydaNoEnWeb-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda NoEn'; src:url('peyda-noen/PeydaNoEnWeb-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda NoEn'; src:url('peyda-noen/PeydaNoEnWeb-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda NoEn'; src:url('peyda-noen/PeydaNoEnWeb-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda NoEn'; src:url('peyda-noen/PeydaNoEnWeb-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda NoEn'; src:url('peyda-noen/PeydaNoEnWeb-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda NoEn'; src:url('peyda-noen/PeydaNoEnWeb-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Peyda NoEn'; src:url('peyda-noen/PeydaNoEnWeb-ExtraBlack.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+/* Vazirmatn Standard v33 — SIL Open Font License 1.1 — github.com/rastikerdar/vazirmatn */
+/* Variable font */
+@font-face {
+  font-family: 'Vazirmatn Variable';
+  src: url('vazirmatn/Vazirmatn[wght].woff2') format('woff2 supports variations'),
+       url('vazirmatn/Vazirmatn[wght].woff2') format('woff2-variations');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Static weights — fallback */
+@font-face { font-family:'Vazirmatn'; src:url('vazirmatn/Vazirmatn-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn'; src:url('vazirmatn/Vazirmatn-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn'; src:url('vazirmatn/Vazirmatn-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn'; src:url('vazirmatn/Vazirmatn-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn'; src:url('vazirmatn/Vazirmatn-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn'; src:url('vazirmatn/Vazirmatn-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn'; src:url('vazirmatn/Vazirmatn-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn'; src:url('vazirmatn/Vazirmatn-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn'; src:url('vazirmatn/Vazirmatn-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/* Vazirmatn Fanum v33 — SIL Open Font License 1.1 — github.com/rastikerdar/vazirmatn */
+@font-face { font-family:'Vazirmatn FaNum'; src:url('vazirmatn-fanum/Vazirmatn-UI-FD-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FaNum'; src:url('vazirmatn-fanum/Vazirmatn-UI-FD-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FaNum'; src:url('vazirmatn-fanum/Vazirmatn-UI-FD-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FaNum'; src:url('vazirmatn-fanum/Vazirmatn-UI-FD-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FaNum'; src:url('vazirmatn-fanum/Vazirmatn-UI-FD-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FaNum'; src:url('vazirmatn-fanum/Vazirmatn-UI-FD-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FaNum'; src:url('vazirmatn-fanum/Vazirmatn-UI-FD-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FaNum'; src:url('vazirmatn-fanum/Vazirmatn-UI-FD-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FaNum'; src:url('vazirmatn-fanum/Vazirmatn-UI-FD-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/* Vazirmatn Fd v33 — SIL Open Font License 1.1 — github.com/rastikerdar/vazirmatn */
+@font-face { font-family:'Vazirmatn FD'; src:url('vazirmatn-fd/Vazirmatn-FD-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FD'; src:url('vazirmatn-fd/Vazirmatn-FD-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FD'; src:url('vazirmatn-fd/Vazirmatn-FD-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FD'; src:url('vazirmatn-fd/Vazirmatn-FD-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FD'; src:url('vazirmatn-fd/Vazirmatn-FD-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FD'; src:url('vazirmatn-fd/Vazirmatn-FD-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FD'; src:url('vazirmatn-fd/Vazirmatn-FD-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FD'; src:url('vazirmatn-fd/Vazirmatn-FD-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FD'; src:url('vazirmatn-fd/Vazirmatn-FD-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/* Vazirmatn Fd Nl v33 — SIL Open Font License 1.1 — github.com/rastikerdar/vazirmatn */
+@font-face { font-family:'Vazirmatn FD NL'; src:url('vazirmatn-fd-nl/Vazirmatn-FD-NL-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FD NL'; src:url('vazirmatn-fd-nl/Vazirmatn-FD-NL-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FD NL'; src:url('vazirmatn-fd-nl/Vazirmatn-FD-NL-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FD NL'; src:url('vazirmatn-fd-nl/Vazirmatn-FD-NL-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FD NL'; src:url('vazirmatn-fd-nl/Vazirmatn-FD-NL-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FD NL'; src:url('vazirmatn-fd-nl/Vazirmatn-FD-NL-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FD NL'; src:url('vazirmatn-fd-nl/Vazirmatn-FD-NL-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FD NL'; src:url('vazirmatn-fd-nl/Vazirmatn-FD-NL-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn FD NL'; src:url('vazirmatn-fd-nl/Vazirmatn-FD-NL-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/* Vazirmatn Nl v33 — SIL Open Font License 1.1 — github.com/rastikerdar/vazirmatn */
+/* Variable font */
+@font-face {
+  font-family: 'Vazirmatn NL Variable';
+  src: url('vazirmatn-nl/Vazirmatn-NL[wght].woff2') format('woff2 supports variations'),
+       url('vazirmatn-nl/Vazirmatn-NL[wght].woff2') format('woff2-variations');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Static weights — fallback */
+@font-face { font-family:'Vazirmatn NL'; src:url('vazirmatn-nl/Vazirmatn-NL-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn NL'; src:url('vazirmatn-nl/Vazirmatn-NL-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn NL'; src:url('vazirmatn-nl/Vazirmatn-NL-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn NL'; src:url('vazirmatn-nl/Vazirmatn-NL-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn NL'; src:url('vazirmatn-nl/Vazirmatn-NL-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn NL'; src:url('vazirmatn-nl/Vazirmatn-NL-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn NL'; src:url('vazirmatn-nl/Vazirmatn-NL-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn NL'; src:url('vazirmatn-nl/Vazirmatn-NL-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn NL'; src:url('vazirmatn-nl/Vazirmatn-NL-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/* Vazirmatn Ui v33 — SIL Open Font License 1.1 — github.com/rastikerdar/vazirmatn */
+@font-face { font-family:'Vazirmatn UI'; src:url('vazirmatn-ui/Vazirmatn-UI-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI'; src:url('vazirmatn-ui/Vazirmatn-UI-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI'; src:url('vazirmatn-ui/Vazirmatn-UI-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI'; src:url('vazirmatn-ui/Vazirmatn-UI-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI'; src:url('vazirmatn-ui/Vazirmatn-UI-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI'; src:url('vazirmatn-ui/Vazirmatn-UI-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI'; src:url('vazirmatn-ui/Vazirmatn-UI-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI'; src:url('vazirmatn-ui/Vazirmatn-UI-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI'; src:url('vazirmatn-ui/Vazirmatn-UI-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/* Vazirmatn Ui Fd Nl v33 — SIL Open Font License 1.1 — github.com/rastikerdar/vazirmatn */
+@font-face { font-family:'Vazirmatn UI FD NL'; src:url('vazirmatn-ui-fd-nl/Vazirmatn-UI-FD-NL-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI FD NL'; src:url('vazirmatn-ui-fd-nl/Vazirmatn-UI-FD-NL-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI FD NL'; src:url('vazirmatn-ui-fd-nl/Vazirmatn-UI-FD-NL-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI FD NL'; src:url('vazirmatn-ui-fd-nl/Vazirmatn-UI-FD-NL-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI FD NL'; src:url('vazirmatn-ui-fd-nl/Vazirmatn-UI-FD-NL-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI FD NL'; src:url('vazirmatn-ui-fd-nl/Vazirmatn-UI-FD-NL-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI FD NL'; src:url('vazirmatn-ui-fd-nl/Vazirmatn-UI-FD-NL-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI FD NL'; src:url('vazirmatn-ui-fd-nl/Vazirmatn-UI-FD-NL-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI FD NL'; src:url('vazirmatn-ui-fd-nl/Vazirmatn-UI-FD-NL-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/* Vazirmatn Ui Nl v33 — SIL Open Font License 1.1 — github.com/rastikerdar/vazirmatn */
+@font-face { font-family:'Vazirmatn UI NL'; src:url('vazirmatn-ui-nl/Vazirmatn-UI-NL-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI NL'; src:url('vazirmatn-ui-nl/Vazirmatn-UI-NL-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI NL'; src:url('vazirmatn-ui-nl/Vazirmatn-UI-NL-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI NL'; src:url('vazirmatn-ui-nl/Vazirmatn-UI-NL-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI NL'; src:url('vazirmatn-ui-nl/Vazirmatn-UI-NL-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI NL'; src:url('vazirmatn-ui-nl/Vazirmatn-UI-NL-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI NL'; src:url('vazirmatn-ui-nl/Vazirmatn-UI-NL-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI NL'; src:url('vazirmatn-ui-nl/Vazirmatn-UI-NL-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn UI NL'; src:url('vazirmatn-ui-nl/Vazirmatn-UI-NL-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/* Vazirmatn Rd v33 — SIL Open Font License 1.1 — github.com/rastikerdar/vazirmatn */
+/* Variable font */
+@font-face {
+  font-family: 'Vazirmatn RD Variable';
+  src: url('vazirmatn-rd/Vazirmatn-RD[wght].woff2') format('woff2 supports variations'),
+       url('vazirmatn-rd/Vazirmatn-RD[wght].woff2') format('woff2-variations');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Static weights — fallback */
+@font-face { font-family:'Vazirmatn RD'; src:url('vazirmatn-rd/Vazirmatn-RD-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD'; src:url('vazirmatn-rd/Vazirmatn-RD-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD'; src:url('vazirmatn-rd/Vazirmatn-RD-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD'; src:url('vazirmatn-rd/Vazirmatn-RD-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD'; src:url('vazirmatn-rd/Vazirmatn-RD-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD'; src:url('vazirmatn-rd/Vazirmatn-RD-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD'; src:url('vazirmatn-rd/Vazirmatn-RD-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD'; src:url('vazirmatn-rd/Vazirmatn-RD-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD'; src:url('vazirmatn-rd/Vazirmatn-RD-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/* Vazirmatn Rd Fd v33 — SIL Open Font License 1.1 — github.com/rastikerdar/vazirmatn */
+@font-face { font-family:'Vazirmatn RD FD'; src:url('vazirmatn-rd-fd/Vazirmatn-RD-FD-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD FD'; src:url('vazirmatn-rd-fd/Vazirmatn-RD-FD-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD FD'; src:url('vazirmatn-rd-fd/Vazirmatn-RD-FD-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD FD'; src:url('vazirmatn-rd-fd/Vazirmatn-RD-FD-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD FD'; src:url('vazirmatn-rd-fd/Vazirmatn-RD-FD-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD FD'; src:url('vazirmatn-rd-fd/Vazirmatn-RD-FD-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD FD'; src:url('vazirmatn-rd-fd/Vazirmatn-RD-FD-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD FD'; src:url('vazirmatn-rd-fd/Vazirmatn-RD-FD-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD FD'; src:url('vazirmatn-rd-fd/Vazirmatn-RD-FD-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/* Vazirmatn Rd Fd Nl v33 — SIL Open Font License 1.1 — github.com/rastikerdar/vazirmatn */
+@font-face { font-family:'Vazirmatn RD FD NL'; src:url('vazirmatn-rd-fd-nl/Vazirmatn-RD-FD-NL-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD FD NL'; src:url('vazirmatn-rd-fd-nl/Vazirmatn-RD-FD-NL-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD FD NL'; src:url('vazirmatn-rd-fd-nl/Vazirmatn-RD-FD-NL-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD FD NL'; src:url('vazirmatn-rd-fd-nl/Vazirmatn-RD-FD-NL-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD FD NL'; src:url('vazirmatn-rd-fd-nl/Vazirmatn-RD-FD-NL-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD FD NL'; src:url('vazirmatn-rd-fd-nl/Vazirmatn-RD-FD-NL-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD FD NL'; src:url('vazirmatn-rd-fd-nl/Vazirmatn-RD-FD-NL-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD FD NL'; src:url('vazirmatn-rd-fd-nl/Vazirmatn-RD-FD-NL-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD FD NL'; src:url('vazirmatn-rd-fd-nl/Vazirmatn-RD-FD-NL-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/* Vazirmatn Rd Nl v33 — SIL Open Font License 1.1 — github.com/rastikerdar/vazirmatn */
+/* Variable font */
+@font-face {
+  font-family: 'Vazirmatn RD NL Variable';
+  src: url('vazirmatn-rd-nl/Vazirmatn-RD-NL[wght].woff2') format('woff2 supports variations'),
+       url('vazirmatn-rd-nl/Vazirmatn-RD-NL[wght].woff2') format('woff2-variations');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Static weights — fallback */
+@font-face { font-family:'Vazirmatn RD NL'; src:url('vazirmatn-rd-nl/Vazirmatn-RD-NL-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD NL'; src:url('vazirmatn-rd-nl/Vazirmatn-RD-NL-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD NL'; src:url('vazirmatn-rd-nl/Vazirmatn-RD-NL-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD NL'; src:url('vazirmatn-rd-nl/Vazirmatn-RD-NL-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD NL'; src:url('vazirmatn-rd-nl/Vazirmatn-RD-NL-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD NL'; src:url('vazirmatn-rd-nl/Vazirmatn-RD-NL-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD NL'; src:url('vazirmatn-rd-nl/Vazirmatn-RD-NL-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD NL'; src:url('vazirmatn-rd-nl/Vazirmatn-RD-NL-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD NL'; src:url('vazirmatn-rd-nl/Vazirmatn-RD-NL-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/* Vazirmatn Rd Ui v33 — SIL Open Font License 1.1 — github.com/rastikerdar/vazirmatn */
+@font-face { font-family:'Vazirmatn RD UI'; src:url('vazirmatn-rd-ui/Vazirmatn-RD-UI-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI'; src:url('vazirmatn-rd-ui/Vazirmatn-RD-UI-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI'; src:url('vazirmatn-rd-ui/Vazirmatn-RD-UI-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI'; src:url('vazirmatn-rd-ui/Vazirmatn-RD-UI-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI'; src:url('vazirmatn-rd-ui/Vazirmatn-RD-UI-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI'; src:url('vazirmatn-rd-ui/Vazirmatn-RD-UI-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI'; src:url('vazirmatn-rd-ui/Vazirmatn-RD-UI-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI'; src:url('vazirmatn-rd-ui/Vazirmatn-RD-UI-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI'; src:url('vazirmatn-rd-ui/Vazirmatn-RD-UI-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/* Vazirmatn Rd Ui Fd v33 — SIL Open Font License 1.1 — github.com/rastikerdar/vazirmatn */
+@font-face { font-family:'Vazirmatn RD UI FD'; src:url('vazirmatn-rd-ui-fd/Vazirmatn-RD-UI-FD-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI FD'; src:url('vazirmatn-rd-ui-fd/Vazirmatn-RD-UI-FD-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI FD'; src:url('vazirmatn-rd-ui-fd/Vazirmatn-RD-UI-FD-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI FD'; src:url('vazirmatn-rd-ui-fd/Vazirmatn-RD-UI-FD-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI FD'; src:url('vazirmatn-rd-ui-fd/Vazirmatn-RD-UI-FD-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI FD'; src:url('vazirmatn-rd-ui-fd/Vazirmatn-RD-UI-FD-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI FD'; src:url('vazirmatn-rd-ui-fd/Vazirmatn-RD-UI-FD-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI FD'; src:url('vazirmatn-rd-ui-fd/Vazirmatn-RD-UI-FD-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI FD'; src:url('vazirmatn-rd-ui-fd/Vazirmatn-RD-UI-FD-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/* Vazirmatn Rd Ui Fd Nl v33 — SIL Open Font License 1.1 — github.com/rastikerdar/vazirmatn */
+@font-face { font-family:'Vazirmatn RD UI FD NL'; src:url('vazirmatn-rd-ui-fd-nl/Vazirmatn-RD-UI-FD-NL-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI FD NL'; src:url('vazirmatn-rd-ui-fd-nl/Vazirmatn-RD-UI-FD-NL-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI FD NL'; src:url('vazirmatn-rd-ui-fd-nl/Vazirmatn-RD-UI-FD-NL-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI FD NL'; src:url('vazirmatn-rd-ui-fd-nl/Vazirmatn-RD-UI-FD-NL-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI FD NL'; src:url('vazirmatn-rd-ui-fd-nl/Vazirmatn-RD-UI-FD-NL-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI FD NL'; src:url('vazirmatn-rd-ui-fd-nl/Vazirmatn-RD-UI-FD-NL-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI FD NL'; src:url('vazirmatn-rd-ui-fd-nl/Vazirmatn-RD-UI-FD-NL-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI FD NL'; src:url('vazirmatn-rd-ui-fd-nl/Vazirmatn-RD-UI-FD-NL-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI FD NL'; src:url('vazirmatn-rd-ui-fd-nl/Vazirmatn-RD-UI-FD-NL-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+/* Vazirmatn Rd Ui Nl v33 — SIL Open Font License 1.1 — github.com/rastikerdar/vazirmatn */
+@font-face { font-family:'Vazirmatn RD UI NL'; src:url('vazirmatn-rd-ui-nl/Vazirmatn-RD-UI-NL-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI NL'; src:url('vazirmatn-rd-ui-nl/Vazirmatn-RD-UI-NL-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI NL'; src:url('vazirmatn-rd-ui-nl/Vazirmatn-RD-UI-NL-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI NL'; src:url('vazirmatn-rd-ui-nl/Vazirmatn-RD-UI-NL-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI NL'; src:url('vazirmatn-rd-ui-nl/Vazirmatn-RD-UI-NL-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI NL'; src:url('vazirmatn-rd-ui-nl/Vazirmatn-RD-UI-NL-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI NL'; src:url('vazirmatn-rd-ui-nl/Vazirmatn-RD-UI-NL-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI NL'; src:url('vazirmatn-rd-ui-nl/Vazirmatn-RD-UI-NL-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Vazirmatn RD UI NL'; src:url('vazirmatn-rd-ui-nl/Vazirmatn-RD-UI-NL-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }

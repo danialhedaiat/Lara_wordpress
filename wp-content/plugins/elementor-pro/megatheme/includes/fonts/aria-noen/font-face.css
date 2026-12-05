@@ -1,0 +1,19 @@
+/**
+ * Aria Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: ARIA-PRO
+ */
+
+/* Upright */
+@font-face { font-family:'Aria NoEn'; src:url('AriaWebNoEng-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria NoEn'; src:url('AriaWebNoEng-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria NoEn'; src:url('AriaWebNoEng-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria NoEn'; src:url('AriaWebNoEng-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria NoEn'; src:url('AriaWebNoEng-Heavy.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria NoEn'; src:url('AriaWebNoEng-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria NoEn'; src:url('AriaWebNoEng-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria NoEn'; src:url('AriaWebNoEng-Normal.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria NoEn'; src:url('AriaWebNoEng-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria NoEn'; src:url('AriaWebNoEng-SemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria NoEn'; src:url('AriaWebNoEng-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Aria NoEn'; src:url('AriaWebNoEng-UltraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }

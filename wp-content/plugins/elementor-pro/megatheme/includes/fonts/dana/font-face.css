@@ -1,0 +1,27 @@
+/**
+ * Dana Pro 10-weight
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: YQZRW5
+ */
+
+/* Variable font */
+@font-face {
+  font-family: 'Dana Variable';
+  src: url('DanaVF.woff2') format('woff2 supports variations'),
+       url('DanaVF.woff2') format('woff2-variations');
+  font-weight: 50 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Upright */
+@font-face { font-family:'Dana'; src:url('Dana-Hairline.woff2') format('woff2'); font-weight:50; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana'; src:url('Dana-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana'; src:url('Dana-UltraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana'; src:url('Dana-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana'; src:url('Dana-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana'; src:url('Dana-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana'; src:url('Dana-DemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana'; src:url('Dana-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana'; src:url('Dana-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Dana'; src:url('Dana-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }

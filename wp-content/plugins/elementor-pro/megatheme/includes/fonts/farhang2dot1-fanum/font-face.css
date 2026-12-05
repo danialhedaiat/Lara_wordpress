@@ -1,0 +1,15 @@
+/**
+ * Farhang2 Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: YTSMNQ
+ */
+
+@font-face { font-family:'Farhang Dot1 FaNum'; src:url('FarhangDot1FaNum-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1 FaNum'; src:url('FarhangDot1FaNum-ExtraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1 FaNum'; src:url('FarhangDot1FaNum-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1 FaNum'; src:url('FarhangDot1FaNum-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1 FaNum'; src:url('FarhangDot1FaNum-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1 FaNum'; src:url('FarhangDot1FaNum-DemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1 FaNum'; src:url('FarhangDot1FaNum-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1 FaNum'; src:url('FarhangDot1FaNum-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Farhang Dot1 FaNum'; src:url('FarhangDot1FaNum-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }

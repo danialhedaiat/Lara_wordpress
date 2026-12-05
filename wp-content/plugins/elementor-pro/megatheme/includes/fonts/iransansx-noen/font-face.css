@@ -1,0 +1,17 @@
+/**
+ * IRANSansX Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: 5BX4MK
+ */
+
+@font-face { font-family:'IRANSansX NoEn'; src:url('IRANSansXNoEn-Thin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn'; src:url('IRANSansXNoEn-UltraLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn'; src:url('IRANSansXNoEn-Light.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn'; src:url('IRANSansXNoEn-Regular.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn'; src:url('IRANSansXNoEn-Medium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn'; src:url('IRANSansXNoEn-DemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn'; src:url('IRANSansXNoEn-Bold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn'; src:url('IRANSansXNoEn-ExtraBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn'; src:url('IRANSansXNoEn-Heavy.woff2') format('woff2'); font-weight:850; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn'; src:url('IRANSansXNoEn-Black.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'IRANSansX NoEn'; src:url('IRANSansXNoEn-ExtraBlack.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }

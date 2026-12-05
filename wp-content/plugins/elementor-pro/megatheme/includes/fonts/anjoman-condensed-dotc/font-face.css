@@ -1,0 +1,35 @@
+/**
+ * Anjoman Max Joined Dots Pro
+ * Copyright: Commercial/Proprietary — fontiran.com
+ * License: VBBZD6
+ */
+
+/* Upright */
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnThin.woff2') format('woff2'); font-weight:100; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnExLight.woff2') format('woff2'); font-weight:200; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnLight.woff2') format('woff2'); font-weight:300; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-Cn.woff2') format('woff2'); font-weight:400; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnMedium.woff2') format('woff2'); font-weight:500; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnSemiBold.woff2') format('woff2'); font-weight:600; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnBold.woff2') format('woff2'); font-weight:700; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnExBold.woff2') format('woff2'); font-weight:800; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnHv.woff2') format('woff2'); font-weight:900; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnBlack.woff2') format('woff2'); font-weight:950; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnExBlack.woff2') format('woff2'); font-weight:960; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnSuperHv.woff2') format('woff2'); font-weight:970; font-style:normal; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnFat.woff2') format('woff2'); font-weight:980; font-style:normal; font-display:swap; }
+
+/* Italic */
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnThinIt.woff2') format('woff2'); font-weight:100; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnExLightIt.woff2') format('woff2'); font-weight:200; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnLightIt.woff2') format('woff2'); font-weight:300; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnIt.woff2') format('woff2'); font-weight:400; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnMediumIt.woff2') format('woff2'); font-weight:500; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnSemiBoldIt.woff2') format('woff2'); font-weight:600; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnBoldIt.woff2') format('woff2'); font-weight:700; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnExBoldIt.woff2') format('woff2'); font-weight:800; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnHvIt.woff2') format('woff2'); font-weight:900; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnBlackIt.woff2') format('woff2'); font-weight:950; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnExBlackIt.woff2') format('woff2'); font-weight:960; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnSuperHvIt.woff2') format('woff2'); font-weight:970; font-style:italic; font-display:swap; }
+@font-face { font-family:'Anjoman Condensed DotC'; src:url('AnjomanMaxC-CnFatIt.woff2') format('woff2'); font-weight:980; font-style:italic; font-display:swap; }
