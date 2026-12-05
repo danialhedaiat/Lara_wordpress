@@ -1,0 +1,99 @@
+# BEGIN Lara Security Protection
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    RewriteRule ^\.deployignore$ - [F,L,NC]
+    RewriteRule ^tools/upload/server/php(/|$) - [F,L,NC]
+    RewriteRule (^|/)jQuery-File-Upload-[^/]+/server/php(/|$) - [F,L,NC]
+
+</IfModule>
+# END Lara Security Protection
+<IfModule mod_headers.c>
+    <If "%{REQUEST_URI} =~ m#^/wp-content/themes/Boom/dist/.*\.(js|mjs)$#">
+        Header always set Access-Control-Allow-Origin "https://www.larastores.ir"
+    </If>
+</IfModule>
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTP_USER_AGENT} (AhrefsBot|SemrushBot) [NC]
+    RewriteRule ^ - [F,L]
+</IfModule>
+# BEGIN SyncBasalam Async
+<IfModule LiteSpeed>
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{REQUEST_URI} /wp-admin/admin-ajax\.php$
+RewriteCond %{QUERY_STRING} (^|&)action=sync_basalam_run_jobs_async(&|$)
+RewriteRule .* - [E=noabort:1,E=SYNCBASALAM_LITESPEED:1]
+</IfModule>
+</IfModule>
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{ENV:SYNCBASALAM_LITESPEED} !^1$
+RewriteCond %{REQUEST_URI} /wp-admin/admin-ajax\.php$
+RewriteCond %{QUERY_STRING} (^|&)action=sync_basalam_run_jobs_async(&|$)
+RewriteRule .* - [E=SYNCBASALAM_NOT_LITESPEED:1]
+</IfModule>
+# END SyncBasalam Async
+# BEGIN LSCACHE
+## LITESPEED WP CACHE PLUGIN - Do not edit the contents of this block! ##
+<IfModule mod_rewrite.c>
+RewriteEngine on
+RewriteRule litespeed/debug/.*\.log$ - [F,L]
+RewriteRule (^|/)\.litespeed_conf\. - [F,L]
+</IfModule>
+<IfModule LiteSpeed>
+CacheLookup on
+RewriteRule .* - [E=Cache-Control:no-autoflush]
+
+### marker ASYNC start ###
+RewriteCond %{REQUEST_URI} /wp-admin/admin-ajax\.php
+RewriteCond %{QUERY_STRING} action=async_litespeed
+RewriteRule .* - [E=noabort:1]
+### marker ASYNC end ###
+
+### marker REST AUTH start ###
+RewriteCond %{HTTP:Authorization} !^$
+RewriteCond %{REQUEST_URI} /wp\-json(?:/|$) [OR]
+RewriteCond %{QUERY_STRING} (^|&)rest_route=
+RewriteRule .* - [E=Cache-Control:no-cache]
+### marker REST AUTH end ###
+
+### marker POSTPASS start ###
+RewriteCond %{HTTP_COOKIE} (^|;\s*)wp-postpass_70490311fe7c84acda8886406a6d884b=
+RewriteRule .* - [E=Cache-Control:no-cache]
+### marker POSTPASS end ###
+
+### marker LOGIN COOKIE start ###
+RewriteRule .? - [E="Cache-Vary:woocommerce_cart_hash"]
+### marker LOGIN COOKIE end ###
+
+### marker DROPQS start ###
+CacheKeyModify -qs:fbclid
+CacheKeyModify -qs:gclid
+CacheKeyModify -qs:utm*
+CacheKeyModify -qs:_ga
+### marker DROPQS end ###
+
+</IfModule>
+## LITESPEED WP CACHE PLUGIN - Do not edit the contents of this block! ##
+# END LSCACHE
+# BEGIN NON_LSCACHE
+## LITESPEED WP CACHE PLUGIN - Do not edit the contents of this block! ##
+## LITESPEED WP CACHE PLUGIN - Do not edit the contents of this block! ##
+# END NON_LSCACHE
+# BEGIN WordPress
+# دستورالعمل‌های (خطوط) بین "BEGIN WordPress" و "END WordPress"
+# به طور پویا تولید شده‌اند، و فقط باید به وسیلهٔ صافی‌های وردرپرس ویرایش شوند.
+# هر تغییری در دستورالعمل‌های بین این نشان‌گرها بازنویشی خواهند شد.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+RewriteBase /
+RewriteRule ^index\.php$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /index.php [L]
+</IfModule>
+
+# END WordPress
